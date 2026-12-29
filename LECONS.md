@@ -1,0 +1,39 @@
+# Leçons apprises
+
+À relire **avant chaque vidéo**. Chaque retour de Roméo devient une règle ici, et si possible une vérification automatique dans le skill. Une erreur ne doit arriver qu'une fois.
+
+Format : `- [date] règle — pourquoi (retour d'origine)`
+
+## Histoire et script
+- [2026-12-29] Le script commence toujours par une **douleur** vécue par le propriétaire, jamais par une info ou par l'appli — « faut que ça commence avec une douleur ».
+- [2026-12-29] De l'humour, pas un cours : un dialogue propriétaire / animal, l'animal commente face caméra — style animoco.
+- [2026-12-29] Le hook (titre en haut + première réplique) doit donner envie de s'arrêter dans la première seconde.
+- [2026-12-29] Le scénario est validé par Roméo **avant** toute voix ou animation, pour économiser des tokens et des crédits.
+- [2026-12-29] Pas de réplique gratuite qui n'apporte rien (le « Bonjour » de Gaston a été retiré) — « le chien répète bonjour pour aucune raison ».
+- [2026-12-29] Galia arrive comme la solution à la fin, montrée sur un vrai écran ; une seule fonction par vidéo.
+
+## Sécurité et promesses
+- [2026-12-29] Aucune dose, aucun diagnostic, aucun nom de médicament montré ou prononcé. Le réflexe montré en cas de doute : appeler le vétérinaire.
+- [2026-12-29] Galia **enregistre et partage**, elle ne donne pas de conseils médicaux : la légende le rappelle.
+- [2026-12-29] « Gratuit » est la seule promesse de prix autorisée.
+
+## Personnages et animation
+- [2026-12-29] Les corps restent fixes : seuls la tête, la bouche, les yeux, les sourcils et les oreilles bougent — « juste la bouche et la tête c'est suffisant ».
+- [2026-12-29] Le dynamisme vient des changements de plan, des zooms lents sur celui qui parle et des changements de lieu.
+- [2026-12-29] Style cartoon simple (réf. Werewolf Undercover) : pas trop de détails — « trop de détail sur le chien et la femme ».
+- [2026-12-29] La propriétaire est une femme blanche, cheveux châtain foncé lisses avec chignon, yeux blancs à pupille noire, sourcils épais, boucles d'oreilles perles (réf. image fournie par Roméo).
+- [2026-12-29] Quand un personnage tient un objet, cacher le bras au repos du même côté : jamais trois bras — « elle a 3 bras ».
+- [2026-12-29] Le téléphone est collé à l'oreille et suit la tête (il est attaché à la tête, pas au corps).
+- [2026-12-29] Vérifier les images clés de **chaque** plan avant le rendu complet : membres, objets, cadrage, sous-titres.
+
+## Voix
+- [2026-12-29] Une prise par réplique (generations_count 1), une réplique par appel.
+- [2026-12-29] Les prises ElevenLabs répètent parfois un mot (« Bonjour. Bonjour. », « Mince ! Mince ! ») : retranscrire chaque prise et couper avec `trim` si le texte ne correspond pas.
+- [2026-12-29] Lancer les générations une par une : en parallèle, le plan gratuit refuse (« Free generations are busy »).
+- [2026-12-29] Voix : Gaston = Barbu `z7CsRcSt1mjWPk2rlNTR`, elle = Manon `PAkyj7pUBjJ55Frp5XIJ`, compagnon (téléphone) = Basile `Plzju78RSY0L8LE5GEyH`.
+- [2026-12-29] Le plan gratuit ElevenLabs n'autorise pas l'usage commercial : plan Starter nécessaire pour publier.
+
+## Visuel et marque
+- [2026-12-29] L'écran de l'appli est une **vraie** capture de Galia (`engine/web/app-accueil.png`, issue de galia-pet.fr), jamais une maquette inventée — « le visuel ne correspond pas à l'application et aux couleurs ».
+- [2026-12-29] Couleurs de marque : bleu #6698ED, corail #FF8E72, jaune #FFD166, navy #1A2B45.
+- [2026-12-29] Format 9:16, 1080×1920 ; sous-titres dans la zone sûre, sur fond sombre (jaune = elle, blanc = l'animal, bleu = au téléphone).
