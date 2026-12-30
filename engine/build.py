@@ -14,7 +14,7 @@ EP = sys.argv[1].rstrip('/')
 E = json.load(open(f'{EP}/episode.json'))
 OUT = f'{EP}/out'; os.makedirs(OUT, exist_ok=True)
 GAP_LINE, GAP_BEAT, PRE = E.get('gap_line', 0.25), E.get('gap_beat', 0.35), 0.15
-CLS = {'w': 'sw', 'wo': 'sw', 'd': 'sd', 'p': 'sp'}
+CLS = {'w': 'sw', 'wo': 'sw', 's': 'ss', 'd': 'sd', 'p': 'sp'}
 
 
 def load(line):
@@ -79,7 +79,7 @@ beats[-1]['t1'] = TOTAL
 N = int(TOTAL * FPS)
 
 mix = np.zeros(int(TOTAL * SR) + SR, np.float32)
-env = {'w': np.zeros(N), 'd': np.zeros(N)}
+env = {'w': np.zeros(N), 's': np.zeros(N), 'd': np.zeros(N)}
 subs = [None] * N; dings = []
 for L_ in placed:
     i0 = int(L_['start'] * SR); x = L_['x']; mix[i0:i0 + len(x)] += x
@@ -124,8 +124,8 @@ for i in range(N):
     t = i / FPS
     bt = next(b for b in beats if t < b['t1'] or b is beats[-1])
     u = (t - bt['t0']) / max(0.01, bt['t1'] - bt['t0'])
-    P = {'t': round(t, 3), 'shot': bt['shot'], 'day': bool(bt.get('day')), 'scene': bt.get('scene', 'salon'), 'animal': E.get('animal', 'chien'),
-         'om': round(float(env['w'][i]), 3), 'dm': round(float(env['d'][i]), 3),
+    P = {'t': round(t, 3), 'shot': bt['shot'], 'day': bool(bt.get('day')), 'scene': bt.get('scene', 'salon'), 'animal': bt.get('animal', E.get('animal', 'chien')), 'animaux': E.get('animaux', []), 'perso': bt.get('perso', 'elle'),
+         'om': round(float(max(env['w'][i], env['s'][i])), 3), 'dm': round(float(env['d'][i]), 3),
          'wOpen': blink(t, 0.4), 'wWorry': 0.45, 'wLook': [0.2, -0.6],
          'wTilt': 0.12 + 0.03 * math.sin(t * 1.3) + env['w'][i] * 0.03, 'wTurn': 0.05 * math.sin(t * 0.7), 'wRoll': 0.05 + 0.03 * math.sin(t * 0.9),
          'dOpen': min(blink(t, 1.9), 0.8), 'dLook': [0, 0],
