@@ -4,8 +4,9 @@
 @font-face{font-family:Pop;src:url('Poppins-Bold.ttf')}
 html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
 canvas{display:block}
-#title{position:absolute;left:0;right:0;top:150px;text-align:center;font-family:Pop,'Poppins',sans-serif;font-weight:700;
- font-size:92px;line-height:1.08;color:#fff;text-shadow:0 6px 0 rgba(0,0,0,.35),0 0 30px rgba(0,0,0,.35);letter-spacing:-1px;padding:0 60px}
+#title{position:absolute;left:70px;right:70px;top:110px;z-index:6;text-align:center;font-family:Pop,'Poppins',sans-serif;font-weight:700;font-size:66px;line-height:1.15;color:#fff;letter-spacing:-0.5px}
+#title:empty{display:none}
+#title>div{display:inline-block;background:rgba(26,43,69,.86);padding:22px 38px;border-radius:34px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 #title .y{color:#ffd24a}
 #sub{position:absolute;z-index:5;left:60px;right:60px;bottom:420px;text-align:center;font-family:Pop,sans-serif;font-size:58px;line-height:1.2;color:#fff;
  text-shadow:0 4px 0 rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.6)}
@@ -317,6 +318,7 @@ const cEars=[-1,1].map(s=>{const e=new THREE.Group();e.position.set(s*0.3,0.36,0
 
 const PETS={chien:{g:dog,head:dHead,jaw:dJaw,jy:-0.36,eyes:dEyes,ears,earZ:0,camY:2.2},chat:{g:cat,head:cHead,jaw:cJaw,jy:-0.3,eyes:cEyes,ears:cEars,earZ:0.22,camY:1.85}};
 let pet=PETS.chien;
+const TITLE_LIFT={hook:0.55,petCU:0.15,dogCU:0.15,ownerCU:0.35,phoneCU:0.35};
 const SPOT_MAIN={p:[1.05,0,0.3],r:-0.45},SPOT_DUO={p:[0.5,0,0.55],r:-0.4},SPOT_2={p:[1.5,0,-0.6],r:-0.35};
 function place(g,sp){g.position.set(...sp.p);g.rotation.y=sp.r;}
 // ---------- shots ----------
@@ -329,7 +331,7 @@ function shotDef(n){scene.updateMatrixWorld(true);
  if(n==='ownerCU'){const h=wp(wHead,[0,-0.45,0]);const p=wp(wHead,[0.5,-0.25,6.2]);return{p,t:h,f:30};}
  if(n==='dogCU'||n==='petCU'){const h=wp(pet.head,[0,-0.3,0]);const p=wp(pet.g,[0.2,pet.camY,4.4]);return{p,t:h,f:30};}
 }
-function setShot(n,z=0){const s=shotDef(n);s.p.lerp(s.t,z);cam.position.copy(s.p);cam.lookAt(s.t);cam.fov=s.f;cam.updateProjectionMatrix();}
+function setShot(n,z=0,lift=0){const s=shotDef(n);s.p.lerp(s.t,z);if(lift){s.p.y+=lift;s.t.y+=lift;}cam.position.copy(s.p);cam.lookAt(s.t);cam.fov=s.f;cam.updateProjectionMatrix();}
 
 function setEyes(eyes,look,open){eyes.forEach(e=>{e.pupil.position.set(look[0]*0.02,look[1]*0.015,0);e.g.scale.y=Math.max(0.08,open);});}
 
@@ -355,7 +357,7 @@ window.renderFrame=(P)=>{
     if(!im.src.endsWith(src))im.src=src;sh.classList.toggle('raw',src!=='app-accueil.png');}{const c=document.getElementById('chk');const k=P.chk??0;c.style.transform=`scale(${k})`;}
   document.getElementById('end').style.display=P.end?'flex':'none';if(P.end&&typeof P.end==='object'){const e=document.getElementById('end');if(e.dataset.k!==JSON.stringify(P.end)){e.dataset.k=JSON.stringify(P.end);e.querySelector('.eL').innerHTML=P.end.logo;e.querySelector('.eT').innerHTML=P.end.text;e.querySelector('.eF').innerHTML=P.end.badge;}}
   const t=P.t||0;
-  setShot(P.shot||'wide',P.zoom||0);
+  setShot(P.shot||'wide',P.zoom||0,P.title?TITLE_LIFT[P.shot]||0:0);   // with a title, the camera rises so the face sits under the banner
   // heads only
   wHead.rotation.set(P.wTilt??0.15,P.wTurn??0,P.wRoll??0.05);
   pet.head.rotation.set(P.dTilt??0,P.dTurn??0.3,P.dRoll??-0.12);
@@ -366,7 +368,7 @@ window.renderFrame=(P)=>{
   wBrows.forEach((b,i)=>{const s=i?1:-1;b.rotation.z=Math.PI/2-s*(P.wWorry??0.3);b.position.y=0.2+(P.wWorry??0.3)*0.03;});
   dBrows.forEach((b,i)=>{const s=i?1:-1;b.rotation.z=Math.PI/2-s*(P.dBrow??0.2);});
   pet.ears.forEach((e,i)=>e.rotation.z=(i?-1:1)*(Math.sin(t*2)*0.03+pet.earZ));
-  document.getElementById('title').innerHTML=P.title||'';
+  {const T=document.getElementById('title');const h=P.title?`<div>${P.title}</div>`:'';if(T.innerHTML!==h)T.innerHTML=h;}
   document.getElementById('sub').innerHTML=P.sub||'';
   renderer.render(scene,cam);
 };

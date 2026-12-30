@@ -63,6 +63,15 @@ def chunks(text, segs):
     return merged
 
 
+# ---------- LECONS.md checks (warnings, the render still runs) ----------
+def warn(m): print('ATTENTION :', m)
+for b in E['beats']:
+    if b.get('title') and len(re.sub(r'<[^>]+>', '', b['title'])) > 40: warn(f"titre trop long ({b['title']!r}) : 40 signes au plus")
+if len(set([E.get('animal', 'chien')] + E.get('animaux', []) + [b['animal'] for b in E['beats'] if b.get('animal')])) > 1:
+    warn("plus d'un animal dans la vidéo : un seul animal pour une vidéo de 30 s")
+_sc = [b.get('scene', 'salon') for b in E['beats']]
+if len(set(_sc)) > 2: warn(f"{len(set(_sc))} lieux ({', '.join(dict.fromkeys(_sc))}) : ne changer de lieu que si l'histoire le demande")
+
 # ---------- timeline ----------
 t = 0.35; placed = []; beats = []
 for bi, beat in enumerate(E['beats']):

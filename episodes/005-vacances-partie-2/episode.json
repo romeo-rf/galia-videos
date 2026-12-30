@@ -1,28 +1,102 @@
 {
-  "id": "005-vacances-partie-2",
-  "titre": "Je garde le chien (partie 2)",
-  "sujet": "partage",
-  "serie": {"nom": "vacances", "partie": 2, "sur": 2},
-  "animal": "chien",
-  "douleur": "Suite de la partie 1 : la pet-sitter ne sait pas quel traitement donner.",
-  "fonction_galia": "Partage avec la pet-sitter (le Cercle, vraie capture « Vos partages ») : elle voit le traitement du jour et coche",
-  "beats": [
-    {"shot": "petCU", "scene": "salon", "mood": "deadpan", "zoom": [0, 0.1],
-     "title": "Partie 2 :<br><span class='y'>la pet-sitter panique</span>",
-     "lines": [{"who": "d", "audio": "g1.mp3", "tag": "[deadpan, summarizing to the camera]",
-                "text": "Résumé : elle est partie, la pet-sitter panique, et moi, j'ai toujours faim."}]},
-    {"shot": "phoneCU", "scene": "parc", "day": true, "app": "cercle", "mood": "phone", "zoom": [0, 0.12],
-     "lines": [
-       {"who": "w", "audio": "o1.mp3", "tag": "[relieved, apologetic]", "text": "Pardon ! Je te partage tout dans Galia. Regarde ton téléphone."},
-       {"who": "p", "audio": "s1.mp3", "tag": "[surprised, relieved]", "text": "Oh ! Tout y est : ce qu'il a, et à quelle heure."}
-     ]},
-    {"shot": "wide", "scene": "salon", "perso": "sitter", "day": true, "app": true, "mood": "calm,smug",
-     "lines": [{"who": "s", "audio": "s2.mp3", "ding": 0.5, "tag": "[pleased]",
-                "text": "Je coche. Et elle voit que c'est fait, même depuis la plage."}]},
-    {"shot": "petCU", "scene": "parc", "day": true, "mood": "sad", "zoom": [0, 0.12],
-     "lines": [{"who": "d", "audio": "g2.mp3", "tag": "[sighs, mock-sad]",
-                "text": "Tout le monde est rassuré. Sauf moi : toujours pas de deuxième petit-déjeuner."}]}
-  ],
-  "end": {"logo": "Galia", "text": "Partage avec la pet-sitter,<br>traitements, vaccins.", "badge": "Gratuit"},
-  "legende": "Partie 2/2 : comment on s'en sort 🐶 Elle partage tout dans Galia, la pet-sitter coche, tout le monde est rassuré. En cas de doute, appelle le vétérinaire. Galia enregistre et partage, elle ne donne pas de conseils. Gratuit. #chien #petsitter #santéanimale #galia"
+ "id": "005-vacances-partie-2",
+ "titre": "Je garde le chien (partie 2)",
+ "sujet": "partage",
+ "serie": {
+  "nom": "vacances",
+  "partie": 2,
+  "sur": 2
+ },
+ "animal": "chien",
+ "douleur": "Suite de la partie 1 : la pet-sitter ne sait pas quel traitement donner.",
+ "fonction_galia": "Partage avec la pet-sitter (le Cercle, vraie capture « Vos partages ») : elle voit le traitement du jour et coche",
+ "beats": [
+  {
+   "shot": "petCU",
+   "scene": "cuisine",
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "title": "Partie 2/2",
+   "lines": [
+    {
+     "who": "d",
+     "audio": "g1.mp3",
+     "tag": "[deadpan, summarizing to the camera]",
+     "text": "Résumé : elle est partie, la pet-sitter panique, et moi, j'ai toujours faim."
+    }
+   ],
+   "day": true,
+   "perso": "sitter"
+  },
+  {
+   "shot": "phoneCU",
+   "scene": "parc",
+   "day": true,
+   "app": "cercle",
+   "mood": "phone",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "lines": [
+    {
+     "who": "w",
+     "audio": "o1.mp3",
+     "tag": "[relieved, apologetic]",
+     "text": "Pardon ! Je te partage tout dans Galia. Regarde ton téléphone."
+    },
+    {
+     "who": "p",
+     "audio": "s1.mp3",
+     "tag": "[surprised, relieved]",
+     "text": "Oh ! Tout y est : ce qu'il a, et à quelle heure."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "scene": "cuisine",
+   "perso": "sitter",
+   "day": true,
+   "app": true,
+   "mood": "calm,smug",
+   "lines": [
+    {
+     "who": "s",
+     "audio": "s2.mp3",
+     "ding": 0.5,
+     "tag": "[pleased]",
+     "text": "Je coche. Et elle voit que c'est fait, même depuis la plage."
+    }
+   ]
+  },
+  {
+   "shot": "petCU",
+   "scene": "cuisine",
+   "day": true,
+   "mood": "sad",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "lines": [
+    {
+     "who": "d",
+     "audio": "g2.mp3",
+     "tag": "[sighs, mock-sad]",
+     "text": "Tout le monde est rassuré. Sauf moi : toujours pas de deuxième petit-déjeuner."
+    }
+   ],
+   "perso": "sitter"
+  }
+ ],
+ "end": {
+  "logo": "Galia",
+  "text": "Partage avec la pet-sitter,<br>traitements, vaccins.",
+  "badge": "Gratuit"
+ },
+ "legende": "Partie 2/2 : comment on s'en sort 🐶 Elle partage tout dans Galia, la pet-sitter coche, tout le monde est rassuré. En cas de doute, appelle le vétérinaire. Galia enregistre et partage, elle ne donne pas de conseils. Gratuit. #chien #petsitter #santéanimale #galia"
 }

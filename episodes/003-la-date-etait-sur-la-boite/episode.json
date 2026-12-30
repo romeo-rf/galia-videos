@@ -3,32 +3,28 @@
   "titre": "La date était sur la boîte…",
   "sujet": "traitements",
   "animal": "chat",
-  "animaux": ["chat", "chien"],
   "douleur": "La date de la dernière pipette antiparasitaire était écrite sur la boîte, et la boîte est à la poubelle.",
   "fonction_galia": "Historique des traitements : chaque soin est noté avec sa date",
   "beats": [
     {"shot": "hook", "scene": "cuisine", "mood": "worried", "zoom": [0, 0.18],
-     "title": "La date était<br><span class='y'>sur la boîte…</span>",
+     "title": "La date ? <span class='y'>Sur la boîte jetée.</span>",
      "lines": [{"who": "w", "audio": "o1.mp3", "tag": "[worried, realizing]",
                 "text": "Sa dernière pipette… la date était sur la boîte. Que j'ai jetée."}]},
-    {"shot": "petCU", "scene": "cuisine", "animal": "chat", "mood": "deadpan", "zoom": [0, 0.08],
+    {"shot": "petCU", "scene": "cuisine", "mood": "deadpan", "zoom": [0, 0.08],
      "lines": [{"who": "d", "audio": "c1.mp3", "tag": "[deadpan, to the camera]",
                 "text": "Mardi. Elle est partie mardi. Avec les épluchures."}]},
-    {"shot": "petCU", "scene": "salon", "animal": "chien", "mood": "smug", "zoom": [0, 0.08],
-     "lines": [{"who": "d", "audio": "g1.mp3", "tag": "[proud, a bit guilty]",
-                "text": "Moi, j'ai essayé de la récupérer. On m'a grondé."}]},
-    {"shot": "phoneCU", "scene": "salon", "mood": "phone", "zoom": [0, 0.4],
+    {"shot": "phoneCU", "scene": "cuisine", "mood": "phone", "zoom": [0, 0.4],
      "lines": [
        {"who": "w", "audio": "o2.mp3", "tag": "[embarrassed, polite]", "text": "Bonjour, je voudrais savoir quand il a eu sa dernière pipette…"},
        {"who": "p", "audio": "v1.mp3", "tag": "[friendly, professional]", "text": "Je regarde son dossier… je vous envoie la date."}
      ]},
-    {"shot": "wide", "scene": "salon", "day": true, "app": true, "animal": "chat", "mood": "calm,smug",
+    {"shot": "wide", "scene": "cuisine", "day": true, "app": true, "mood": "calm,smug",
      "lines": [{"who": "d", "audio": "c2.mp3", "ding": 1.7, "tag": "[calm, a bit smug]",
                 "text": "Depuis, chaque soin est noté dans Galia, avec sa date. Plus besoin de fouiller la poubelle."}]},
-    {"shot": "petCU", "scene": "parc", "day": true, "animal": "chien", "mood": "sad", "zoom": [0, 0.12],
-     "lines": [{"who": "d", "audio": "g2.mp3", "tag": "[sighs, mock-sad]",
-                "text": "Dommage. C'était mon activité préférée."}]}
+    {"shot": "petCU", "scene": "cuisine", "day": true, "mood": "sad", "zoom": [0, 0.12],
+     "lines": [{"who": "d", "audio": "c3.mp3", "tag": "[sighs, mock-sad]",
+                "text": "Dommage. J'aimais bien la regarder fouiller."}]}
   ],
   "end": {"logo": "Galia", "text": "Traitements, vaccins,<br>historique.", "badge": "Gratuit"},
-  "legende": "La date était sur la boîte… et la boîte est à la poubelle 🐱🐶 Ton vétérinaire peut retrouver la date dans le dossier de ton animal. Galia garde la date de chaque soin, elle ne donne pas de conseils. Gratuit. #chat #chien #santéanimale #galia"
+  "legende": "La date était sur la boîte… et la boîte est à la poubelle 🐱 Ton vétérinaire peut retrouver la date dans le dossier de ton animal. Galia garde la date de chaque soin, elle ne donne pas de conseils. Gratuit. #chat #santéanimale #galia"
 }

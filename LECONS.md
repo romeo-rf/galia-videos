@@ -8,10 +8,13 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 - [2026-12-29] Le script commence toujours par une **douleur** vécue par le propriétaire, jamais par une info ou par l'appli — « faut que ça commence avec une douleur ».
 - [2026-12-29] De l'humour, pas un cours : un dialogue propriétaire / animal, l'animal commente face caméra — style animoco.
 - [2026-12-29] Le hook (titre en haut + première réplique) doit donner envie de s'arrêter dans la première seconde.
+- [2026-12-30] Le titre du hook est court (une ligne ou deux, moins de 40 signes), dans un bandeau navy en haut, et ne cache **jamais** un visage ; il ajoute quelque chose que la première réplique ne dit pas, sinon on l'enlève — « le titre est soit inutile soit mal présenté » (retour sur 004 : le titre couvrait les yeux de la pet-sitter).
+- [2026-12-30] Le moment de la journée suit l'histoire : un « traitement du matin » se joue de jour (`day`).
 - [2026-12-29] Le scénario est validé par Roméo **avant** toute voix ou animation, pour économiser des tokens et des crédits.
 - [2026-12-29] Pas de réplique gratuite qui n'apporte rien (le « Bonjour » de Gaston a été retiré) — « le chien répète bonjour pour aucune raison ».
 - [2026-12-29] Galia arrive comme la solution à la fin, montrée sur un vrai écran ; une seule fonction par vidéo.
-- [2026-12-30] Pour plus de réalisme, on peut ajouter des personnages (pet-sitter, clinique, famille), plusieurs animaux et plusieurs décors dans une même vidéo — « n'hésite pas à ajouter d'autres personnages, d'autres scènes ou même d'autres animaux ».
+- [2026-12-30] Pour plus de réalisme, on peut ajouter des personnages (pet-sitter, clinique, famille) — « n'hésite pas à ajouter d'autres personnages ».
+- [2026-12-30] **Un seul animal** dans une vidéo de 30 secondes : chien et chat ensemble, c'est trop — « il y a un chien et un chat, ce qui est trop pour la vidéo ; pour une vidéo plus longue ça aurait pu marcher » (retour sur 003).
 - [2026-12-30] Une vidéo peut être plus longue, ou une histoire en plusieurs parties : la partie 1 finit sur la douleur et « À suivre… », la dernière partie apporte Galia (champ `serie` de l'épisode) — « une vidéo qui commence avec une histoire et se termine sur une autre ».
 - [2026-12-30] On peut préparer les vidéos d'avance, par lots de 3 à 5 scripts validés ensemble — pour qu'un retour sur une vidéo publiée ne force pas à refaire tout un stock.
 
@@ -24,7 +27,7 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 ## Personnages et animation
 - [2026-12-29] Les corps restent fixes : seuls la tête, la bouche, les yeux, les sourcils et les oreilles bougent — « juste la bouche et la tête c'est suffisant ».
 - [2026-12-29] Le dynamisme vient des changements de plan, des zooms lents sur celui qui parle et des changements de lieu.
-- [2026-12-30] Varier les décors : le moteur a `salon`, `cuisine`, `veto`, `parc`, `chambre` (champ `scene` du beat) ; viser au moins 3 lieux par vidéo — « je veux que l'on crée d'autres scènes » (retour sur l'épisode 002).
+- [2026-12-30] Le moteur a `salon`, `cuisine`, `veto`, `parc`, `chambre` (champ `scene`), mais on **ne change de lieu que si l'histoire le demande** (elle est chez elle puis part chez le véto ; elle appelle depuis ses vacances). Sinon, toute la vidéo reste dans un seul lieu, et le dynamisme vient des cadrages — « faire changer de scène, ça n'a aucun intérêt pour ces vidéos » (retour sur 003-005, remplace la règle des 3 lieux).
 - [2026-12-30] Deux animaux : Gaston le chien et un chat tigré gris (champ `animal` de l'épisode, `chien` ou `chat`) ; alterner, les chats étant majoritaires dans la base Galia — « créer un chat est une bonne idée » (retour sur l'épisode 002).
 - [2026-12-29] Style cartoon simple (réf. Werewolf Undercover) : pas trop de détails — « trop de détail sur le chien et la femme ».
 - [2026-12-29] La propriétaire est une femme blanche, cheveux châtain foncé lisses avec chignon, yeux blancs à pupille noire, sourcils épais, boucles d'oreilles perles (réf. image fournie par Roméo).
