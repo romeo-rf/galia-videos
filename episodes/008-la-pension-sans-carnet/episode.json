@@ -204,11 +204,10 @@
      "who": "d",
      "tag": "[calm, a bit smug]",
      "text": "L'année d'après, ses vaccins étaient dans Galia. Elle a montré son téléphone, et c'était réglé.",
-     "ding": 3.2,
      "audio": "g5.mp3"
     }
    ],
-   "app": true,
+   "app": "vaccins",
    "mood": "calm,smug",
    "day": true
   },

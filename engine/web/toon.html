@@ -14,14 +14,14 @@ canvas{display:block}
 #app{position:absolute;inset:0;display:none;align-items:center;justify-content:center}
 .shot{position:relative;width:558px;height:1150px;margin-top:-240px;transform:rotate(-3deg);filter:drop-shadow(0 40px 60px rgba(0,0,0,.45))}
 .shot img{width:100%;height:100%;display:block}
-.shot.raw{width:520px;height:1128px;transform:translate(310px,120px) rotate(5deg) scale(.6);box-sizing:border-box;border:16px solid #15151b;border-radius:70px;overflow:hidden;background:#fff}.shot.raw img{object-fit:cover}.shot.raw #chk{display:none}
+.shot.raw{width:520px;height:1128px;transform:rotate(-3deg);box-sizing:border-box;border:16px solid #15151b;border-radius:70px;overflow:hidden;background:#fff}.shot.raw.side{transform:translate(310px,120px) rotate(5deg) scale(.6)}.shot.raw img{object-fit:cover}.shot.raw #chk{display:none}
 #chk{position:absolute;left:468px;top:582px;width:42px;height:42px;border-radius:50%;background:#43a85a;color:#fff;font:700 28px 'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;transform:scale(0);transition:none}
 #end{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;background:rgba(26,43,69,.82);font-family:Pop,sans-serif;color:#fff;text-align:center}
 .eL{font-size:150px;color:#6698ED;line-height:1}.eT{font-size:72px;line-height:1.15;margin:40px 0}.eF{font-size:64px;background:#FFD166;color:#2a1a22;padding:14px 54px;border-radius:60px}
 </style></head><body>
 <div id="title"></div><div id="sub"></div>
 <div id="app"><div class="shot"><img src="app-accueil.png"><div id="chk">✓</div></div></div>
-<img src="app-cercle.png" style="display:none"><div id="end"><div class="eL">Galia</div><div class="eT">Traitements, vaccins,<br>partage en famille.</div><div class="eF">Gratuit</div></div>
+<img src="app-cercle.png" style="display:none"><img src="app-vaccins.png" style="display:none"><img src="app-fiche.png" style="display:none"><div id="end"><div class="eL">Galia</div><div class="eT">Traitements, vaccins,<br>partage en famille.</div><div class="eF">Gratuit</div></div>
 <script type="module">
 import * as THREE from './three.module.js';
 const W=1080,H=1920;
@@ -51,7 +51,7 @@ Object.assign(key.shadow.camera,{left:-6,right:6,top:6,bottom:-4});key.shadow.ra
 const rim=new THREE.DirectionalLight('#7aa0ff',0.9);rim.position.set(2,4,-6);scene.add(rim);
 
 // ---------- sets (décors) ----------
-const SETS={};for(const n of['salon','cuisine','veto','parc','chambre']){SETS[n]=new THREE.Group();SETS[n].name=n;scene.add(SETS[n]);}
+const SETS={};for(const n of['salon','cuisine','veto','parc','chambre','refuge','pension']){SETS[n]=new THREE.Group();SETS[n].name=n;scene.add(SETS[n]);}
 CUR=SETS.salon;
 // ---------- room (salon) ----------
 const floor=mesh(new THREE.PlaneGeometry(30,30),M('#8a5a3c',{r:0.9}),[0,0,0]);floor.rotation.x=-Math.PI/2;
@@ -106,6 +106,7 @@ mesh(new THREE.BoxGeometry(0.5,0.12,0.32),M('#ffffff',{r:0.4}),[0,0,0],[1,1,1],p
 mesh(new THREE.BoxGeometry(0.5,0.125,0.12),M('#2fa58a'),[0,0,-0.06],[1,1,1],pill);
 for(let k=0;k<3;k++)mesh(cap(0.03,0.06),M('#f7f2ea',{r:0.3}),[-0.1+k*0.1,0.08,0.22],[1,1,1],pill).rotation.z=Math.PI/2;
 mesh(new THREE.BoxGeometry(0.28,0.03,0.5),M('#1c1c24',{r:0.3}),[-0.45,0.97,0.15],[1,1,1],table).rotation.y=-0.3;
+const PAPERS=[];for(const [x,z,r,c] of [[0.35,-0.2,0.3,'#ffffff'],[0.05,-0.3,-0.4,'#f4f1e6'],[0.55,0.25,1.1,'#ffffff'],[-0.2,-0.05,0.8,'#fff6d8'],[0.2,0.0,-0.1,'#FF8E72']]){const q=mesh(new THREE.BoxGeometry(0.42,0.012,0.56),M(c,{r:0.9}),[x,0.975+PAPERS.length*0.006,z],[1,1,1],table);q.rotation.y=r;q.visible=false;PAPERS.push(q);}
 mesh(new THREE.BoxGeometry(0.25,0.032,0.45),M('#4fb0ff',{e:'#4fb0ff',ei:0.6}),[-0.45,0.975,0.15],[1,1,1],table).rotation.y=-0.3;
 
 CUR=scene;
@@ -211,7 +212,41 @@ CUR=SETS.chambre;
 }
 pane('chambre',[1.6,3.7,-3.1],1.3,1.5);
 CUR=scene;
-const SET_SKY={salon:['#f3d9b8','#2a1a22'],cuisine:['#f3d9b8','#2a1a22'],veto:['#f3d9b8','#2a1a22'],chambre:['#f3d9b8','#2a1a22'],parc:['#a9dcff','#1b2550']};
+// ---- REFUGE (adoption) ----
+CUR=SETS.refuge;
+{ floorOf('#c99a6b','#ad7f55');wallOf('#cfe3c2','#a9c79a');
+  // stacked cat boxes with bars
+  for(let r=0;r<2;r++)for(let c=0;c<3;c++){const x=1.4+c*1.05,y=0.55+r*1.05;
+    mesh(new THREE.BoxGeometry(1.0,1.0,0.9),M('#f6ead8',{r:0.8}),[x,y,-2.7]);
+    mesh(new THREE.BoxGeometry(0.86,0.86,0.05),M('#3b2f2a',{r:0.9}),[x,y,-2.24]);
+    for(let k=0;k<5;k++)mesh(cyl(0.015,0.015,0.84),M('#b8bec6',{r:0.3}),[x-0.34+k*0.17,y,-2.2]);}
+  // cat tree
+  mesh(cyl(0.12,0.12,2.6),M('#e6d2ad',{r:1}),[-3.1,1.3,-2.3]);for(const [y,r] of [[0.9,0.55],[1.8,0.45],[2.6,0.4]])mesh(cyl(r,r,0.1),M('#9fb6c9',{r:1}),[-3.1,y,-2.3]);
+  // heart poster + paw prints
+  mesh(new THREE.BoxGeometry(1.3,1.3,0.05),M('#ffffff'),[-1.2,4.2,-3.12]);
+  {const h=new THREE.Group();h.position.set(-1.2,4.2,-3.06);CUR.add(h);for(const s of[-1,1])mesh(sph(0.22),M('#FF8E72'),[s*0.15,0.08,0],[1,1,0.2],h);const t=mesh(new THREE.ConeGeometry(0.32,0.42,4),M('#FF8E72'),[0,-0.18,0],[1,1,0.2],h);t.rotation.z=Math.PI;}
+  // bench under the woman + carrier on the floor
+  const wd=M('#b87a45',{r:0.7});mesh(new THREE.BoxGeometry(2.6,0.14,0.9),wd,[-0.8,0.86,-1.45]);for(const x of[-1.9,0.3])mesh(new THREE.BoxGeometry(0.12,0.8,0.8),wd,[x,0.4,-1.45]);
+  mesh(new THREE.BoxGeometry(0.9,0.6,0.6),M('#6698ED',{r:0.6}),[-2.4,0.3,0.4]);mesh(new THREE.BoxGeometry(0.5,0.4,0.03),M('#2d3a52'),[-2.4,0.3,0.71]);
+}
+pane('refuge',[0.1,4.0,-3.1],1.4,1.1);
+// ---- PENSION ----
+CUR=SETS.pension;
+{ floorOf('#d8c8a8');wallOf('#ffe2a8','#f0c27a');
+  // kennel fences
+  for(let c=0;c<3;c++){const x=1.3+c*1.3;mesh(new THREE.BoxGeometry(1.2,0.08,0.08),M('#5a6470'),[x,1.6,-2.4]);
+    for(let k=0;k<7;k++)mesh(cyl(0.02,0.02,1.6),M('#8a949e',{r:0.3}),[x-0.55+k*0.18,0.8,-2.4]);mesh(sph(0.25),M('#c9a06a'),[x,0.2,-2.8],[1.4,0.6,1]);}
+  // bone poster, leash hooks
+  mesh(new THREE.BoxGeometry(1.4,0.9,0.05),M('#ffffff'),[-1.3,4.3,-3.12]);
+  {const b=new THREE.Group();b.position.set(-1.3,4.3,-3.07);CUR.add(b);mesh(cap(0.08,0.6),M('#6698ED'),[0,0,0],[1,1,0.3],b).rotation.z=Math.PI/2;for(const sx of[-1,1])for(const sy of[-1,1])mesh(sph(0.1),M('#6698ED'),[sx*0.36,sy*0.08,0],[1,1,0.3],b);}
+  for(let k=0;k<4;k++){mesh(cyl(0.03,0.03,0.15),M('#5a6470'),[-3.4+k*0.35,3.0,-3.1]).rotation.x=Math.PI/2;mesh(cap(0.025,0.9),M(['#FF8E72','#6698ED','#FFD166','#3fb27f'][k]),[-3.4+k*0.35,2.45,-3.05]);}
+  // reception stool + counter in front
+  mesh(cyl(0.55,0.55,0.12),M('#6698ED',{r:0.6}),[-0.85,0.88,-1.25]);mesh(cyl(0.06,0.08,0.85),M('#5a6470'),[-0.85,0.42,-1.25]);
+  mesh(new THREE.BoxGeometry(2.4,1.0,0.7),M('#f6ead8',{r:0.7}),[-0.9,0.5,0.95]);mesh(new THREE.BoxGeometry(2.5,0.08,0.8),M('#b87a45'),[-0.9,1.04,0.95]);
+}
+pane('pension',[0.4,4.0,-3.1],1.2,1.0);
+CUR=scene;
+const SET_SKY={salon:['#f3d9b8','#2a1a22'],cuisine:['#f3d9b8','#2a1a22'],veto:['#f3d9b8','#2a1a22'],chambre:['#f3d9b8','#2a1a22'],refuge:['#f3d9b8','#2a1a22'],pension:['#f3d9b8','#2a1a22'],parc:['#a9dcff','#1b2550']};
 let curSet='';
 function setScene(n){n=SETS[n]?n:'salon';if(n===curSet)return;curSet=n;for(const k in SETS)SETS[k].visible=(k===n);}
 // ---------- simple dot eyes ----------
@@ -262,13 +297,19 @@ const phoneArm=new THREE.Group();woman.add(phoneArm);const phoneHead=new THREE.G
  const ph=mesh(new THREE.BoxGeometry(0.07,0.46,0.22),M('#1c1c24',{r:0.3}),[-0.63,-0.1,0.16],[1,1,1],phoneHead);ph.rotation.x=0.45;
  mesh(sph(0.135),skin,[-0.69,-0.24,0.1],[1,1.05,0.9],phoneHead);}
 phoneArm.visible=false;phoneHead.visible=false;
+const GLASSES=[];{const gm=M('#2b2b33',{r:0.4});for(const s of[-1,1]){const r=mesh(new THREE.TorusGeometry(0.135,0.018,10,32),gm,[s*0.2,0.02,0.6],[1,1,1],wHead);GLASSES.push(r);}
+ GLASSES.push(mesh(cyl(0.012,0.012,0.13),gm,[0,0.05,0.62],[1,1,1],wHead));GLASSES[2].rotation.z=Math.PI/2;GLASSES.forEach(m=>{m.visible=false;m.castShadow=false;});}
 // characters sharing the seated body: the owner (elle) and the pet-sitter
 const PERSO={elle:{skin:'#f0bf98',hair:'#4a2416',top:'#e86a86',jean:'#3f5a8f',brow:'#3a1a10',bun:true},
-  sitter:{skin:'#d9a27c',hair:'#e8bd62',top:'#5fb38a',jean:'#2f3a52',brow:'#9a6a28',bun:false}};
+  sitter:{skin:'#d9a27c',hair:'#e8bd62',top:'#5fb38a',jean:'#2f3a52',brow:'#9a6a28',bun:false,hs:'tail'},
+  benevole:{skin:'#e8b48e',hair:'#b5532a',top:'#FFD166',jean:'#3f5a8f',brow:'#7a3216',bun:false,hs:'short'},
+  veto:{skin:'#a8714e',hair:'#1c1412',top:'#f4f6f8',jean:'#5b6a7d',brow:'#1c1412',bun:false,hs:'tail',glasses:true},
+  pension:{skin:'#f2c4a0',hair:'#2a1c16',top:'#FF8E72',jean:'#2f3a52',brow:'#2a1c16',bun:false,hs:'tail'},
+  mamie:{skin:'#f3c9ab',hair:'#d4d4da',top:'#8a6db0',jean:'#6a5a4a',brow:'#9a9aa4',bun:true,glasses:true}};
 let curPerso='';
 function setPerso(n){n=PERSO[n]?n:'elle';if(n===curPerso)return;curPerso=n;const c=PERSO[n];
   skin.color.set(c.skin);hair.color.set(c.hair);sweat.color.set(c.top);jean.color.set(c.jean);browM.color.set(c.brow);
-  BUN.forEach(m=>m.visible=c.bun);PEARLS.forEach(m=>m.visible=c.bun);TAIL.forEach(m=>m.visible=!c.bun);}
+  BUN.forEach(m=>m.visible=c.bun);PEARLS.forEach(m=>m.visible=c.bun);TAIL.forEach(m=>m.visible=!c.bun&&c.hs!=='short');GLASSES.forEach(m=>m.visible=!!c.glasses);}
 
 // ---------- DOG Gaston (simple) ----------
 const dog=new THREE.Group();dog.position.set(1.05,0,0.3);dog.rotation.y=-0.45;scene.add(dog);
@@ -348,13 +389,13 @@ function setDay(d){
   shade.material.emissiveIntensity=d?0.4:1.4;rim.color.set(d?'#ffffff':'#7aa0ff');
 }
 window.renderFrame=(P)=>{
-  setScene(P.scene||'salon');setPerso(P.perso||'elle');pet=PETS[P.animal]||PETS.chien;
+  setScene(P.scene||'salon');setPerso(P.perso||'elle');PAPERS.forEach(q=>q.visible=!!P.papiers);pet=PETS[P.animal]||PETS.chien;
   const vis=new Set([P.animal||'chien',...(P.animaux||[])]);
   for(const k in PETS){const q=PETS[k];q.g.visible=vis.has(k);place(q.g,q===pet?(vis.size>1?SPOT_DUO:SPOT_MAIN):SPOT_2);if(q!==pet){q.head.rotation.set(0.05,0.35+0.05*Math.sin((P.t||0)*0.8),0);q.jaw.scale.y=0.3;}}
   setDay(!!P.day);phoneArm.visible=!!P.phone;phoneHead.visible=!!P.phone;wArmL.forEach(m=>m.visible=!P.phone);
   document.getElementById('app').style.display=P.app?'flex':'none';
   if(P.app){const im=document.querySelector('#app img'),sh=document.querySelector('#app .shot');const src=(typeof P.app==='string'&&P.app!=='accueil')?`app-${P.app}.png`:'app-accueil.png';
-    if(!im.src.endsWith(src))im.src=src;sh.classList.toggle('raw',src!=='app-accueil.png');}{const c=document.getElementById('chk');const k=P.chk??0;c.style.transform=`scale(${k})`;}
+    if(!im.src.endsWith(src))im.src=src;sh.classList.toggle('raw',src!=='app-accueil.png');sh.classList.toggle('side',P.shot==='phoneCU');}{const c=document.getElementById('chk');const k=P.chk??0;c.style.transform=`scale(${k})`;}
   document.getElementById('end').style.display=P.end?'flex':'none';if(P.end&&typeof P.end==='object'){const e=document.getElementById('end');if(e.dataset.k!==JSON.stringify(P.end)){e.dataset.k=JSON.stringify(P.end);e.querySelector('.eL').innerHTML=P.end.logo;e.querySelector('.eT').innerHTML=P.end.text;e.querySelector('.eF').innerHTML=P.end.badge;}}
   const t=P.t||0;
   setShot(P.shot||'wide',P.zoom||0,P.title?TITLE_LIFT[P.shot]||0:0);   // with a title, the camera rises so the face sits under the banner

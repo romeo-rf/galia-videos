@@ -67,10 +67,11 @@ def chunks(text, segs):
 def warn(m): print('ATTENTION :', m)
 for b in E['beats']:
     if b.get('title') and len(re.sub(r'<[^>]+>', '', b['title'])) > 40: warn(f"titre trop long ({b['title']!r}) : 40 signes au plus")
-if len(set([E.get('animal', 'chien')] + E.get('animaux', []) + [b['animal'] for b in E['beats'] if b.get('animal')])) > 1:
+_long = sum(len(l['text'].split()) for b in E['beats'] for l in b['lines']) > 110   # ~50 s and more: a real story
+if not _long and len(set([E.get('animal', 'chien')] + E.get('animaux', []) + [b['animal'] for b in E['beats'] if b.get('animal')])) > 1:
     warn("plus d'un animal dans la vidéo : un seul animal pour une vidéo de 30 s")
 _sc = [b.get('scene', 'salon') for b in E['beats']]
-if len(set(_sc)) > 2: warn(f"{len(set(_sc))} lieux ({', '.join(dict.fromkeys(_sc))}) : ne changer de lieu que si l'histoire le demande")
+if not _long and len(set(_sc)) > 2: warn(f"{len(set(_sc))} lieux ({', '.join(dict.fromkeys(_sc))}) : ne changer de lieu que si l'histoire le demande")
 
 # ---------- timeline ----------
 t = 0.35; placed = []; beats = []
@@ -133,7 +134,7 @@ for i in range(N):
     t = i / FPS
     bt = next(b for b in beats if t < b['t1'] or b is beats[-1])
     u = (t - bt['t0']) / max(0.01, bt['t1'] - bt['t0'])
-    P = {'t': round(t, 3), 'shot': bt['shot'], 'day': bool(bt.get('day')), 'scene': bt.get('scene', 'salon'), 'animal': bt.get('animal', E.get('animal', 'chien')), 'animaux': E.get('animaux', []), 'perso': bt.get('perso', 'elle'),
+    P = {'t': round(t, 3), 'shot': bt['shot'], 'day': bool(bt.get('day')), 'scene': bt.get('scene', 'salon'), 'animal': bt.get('animal', E.get('animal', 'chien')), 'animaux': E.get('animaux', []), 'perso': bt.get('perso', 'elle'), 'papiers': bool(bt.get('papiers')),
          'om': round(float(max(env['w'][i], env['s'][i])), 3), 'dm': round(float(env['d'][i]), 3),
          'wOpen': blink(t, 0.4), 'wWorry': 0.45, 'wLook': [0.2, -0.6],
          'wTilt': 0.12 + 0.03 * math.sin(t * 1.3) + env['w'][i] * 0.03, 'wTurn': 0.05 * math.sin(t * 0.7), 'wRoll': 0.05 + 0.03 * math.sin(t * 0.9),

@@ -31,7 +31,7 @@
    "lines": [
     {
      "who": "s",
-     "tag": "[old lady, confident, warm]",
+     "tag": "[confident, warm]",
      "text": "Ne t'inquiète pas, ma chérie. J'ai élevé trois enfants et quatre chiens.",
      "audio": "m1.mp3"
     }
@@ -86,7 +86,7 @@
    "lines": [
     {
      "who": "s",
-     "tag": "[old lady, dismissive]",
+     "tag": "[dismissive, amused]",
      "text": "Oui, oui, oui.",
      "audio": "m2.mp3"
     }
@@ -105,7 +105,7 @@
    "lines": [
     {
      "who": "s",
-     "tag": "[old lady, puzzled]",
+     "tag": "[puzzled, searching]",
      "text": "Bon… ce petit papier… je l'ai mis où ?",
      "audio": "m3.mp3"
     }
@@ -142,7 +142,7 @@
    "lines": [
     {
      "who": "s",
-     "tag": "[old lady, on the phone, loud]",
+     "tag": "[on the phone, a bit loud]",
      "text": "Allô, ma chérie ? C'est quoi, déjà, pour son traitement ?",
      "audio": "m4.mp3"
     },
@@ -168,7 +168,7 @@
    "lines": [
     {
      "who": "s",
-     "tag": "[old lady, delighted]",
+     "tag": "[delighted]",
      "text": "Oh ! Et c'est écrit en gros, en plus !",
      "audio": "m5.mp3"
     }
@@ -189,7 +189,7 @@
      "who": "d",
      "tag": "[calm, a bit smug]",
      "text": "Depuis, Mamie voit tout dans Galia. Elle coche, et tout le monde sait que c'est fait.",
-     "ding": 3.3,
+     "ding": 3.14,
      "audio": "c3.mp3"
     }
    ],

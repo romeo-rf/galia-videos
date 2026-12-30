@@ -181,11 +181,10 @@
      "who": "d",
      "tag": "[calm, a bit smug]",
      "text": "Depuis, son carnet est dans Galia : ses vaccins, ses visites, les papiers en photo. Tout au même endroit.",
-     "ding": 3.0,
      "audio": "c5.mp3"
     }
    ],
-   "app": true,
+   "app": "fiche",
    "mood": "calm,smug",
    "day": true
   },
