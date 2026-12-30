@@ -1,0 +1,32 @@
+{
+  "id": "002-le-vermifuge-c-etait-quand",
+  "titre": "Le vermifuge, c'était quand ?",
+  "sujet": "traitements",
+  "douleur": "Personne ne se souvient de la date du dernier vermifuge : on devine, et on finit par oublier.",
+  "fonction_galia": "Rappel du prochain vermifuge : le jour venu, il s'affiche dans « À faire aujourd'hui »",
+  "beats": [
+    {"shot": "hook", "mood": "worried", "zoom": [0, 0.18],
+     "title": "Le vermifuge,<br><span class='y'>c'était quand ?</span>",
+     "lines": [{"who": "w", "audio": "o1.mp3", "tag": "[worried, thinking out loud]",
+                "text": "Attends… son vermifuge, c'était quand ? Mars ? Juillet ?"}]},
+    {"shot": "dogCU", "mood": "deadpan", "zoom": [0, 0.08],
+     "lines": [{"who": "d", "audio": "d1.mp3", "tag": "[deadpan, to the camera]",
+                "text": "Elle a dit « mars » avec beaucoup d'assurance. On est en décembre."}]},
+    {"shot": "phoneCU", "mood": "phone", "zoom": [0, 0.45],
+     "lines": [
+       {"who": "w", "audio": "o2.mp3", "tag": "[hopeful, quick]", "text": "Tu te souviens quand il a eu son vermifuge ?"},
+       {"who": "p", "audio": "p1.mp3", "tag": "[casual, surprised]", "text": "Euh… c'est pas toi qui t'en occupes ?"},
+       {"who": "w", "audio": "o3.mp3", "tag": "[flat, dismayed]", "text": "…Super.",
+        "face": {"wWorry": 0.65, "wOpen": 0.6, "wLook": [0.2, 0]}},
+       {"who": "p", "audio": "p2.mp3", "tag": "[calm, helpful]", "text": "Appelle le véto, il aura la date."}
+     ]},
+    {"shot": "wide", "day": true, "app": true, "mood": "calm,smug",
+     "lines": [{"who": "d", "audio": "d2.mp3", "ding": 2.6, "tag": "[calm, a bit smug]",
+                "text": "Depuis, c'est noté dans Galia. Le jour venu, ça s'affiche, elle coche. Fini les devinettes."}]},
+    {"shot": "dogCU", "day": true, "mood": "sad", "zoom": [0, 0.12],
+     "lines": [{"who": "d", "audio": "d3.mp3", "tag": "[sighs, resigned]",
+                "text": "Le seul souci : maintenant, je n'y échappe plus."}]}
+  ],
+  "end": {"logo": "Galia", "text": "Traitements, rappels,<br>partage en famille.", "badge": "Gratuit"},
+  "legende": "Le vermifuge, c'était quand déjà ? 🐶 Si tu ne sais plus, demande à ton vétérinaire : il a la date. Galia enregistre les traitements et te les rappelle le jour venu, elle ne donne pas de conseils. Gratuit. #chien #chat #santéanimale #galia"
+}
