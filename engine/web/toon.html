@@ -223,8 +223,8 @@ CUR=SETS.refuge;
   // cat tree
   mesh(cyl(0.12,0.12,2.6),M('#e6d2ad',{r:1}),[-3.1,1.3,-2.3]);for(const [y,r] of [[0.9,0.55],[1.8,0.45],[2.6,0.4]])mesh(cyl(r,r,0.1),M('#9fb6c9',{r:1}),[-3.1,y,-2.3]);
   // heart poster + paw prints
-  mesh(new THREE.BoxGeometry(1.3,1.3,0.05),M('#ffffff'),[-1.2,4.2,-3.12]);
-  {const h=new THREE.Group();h.position.set(-1.2,4.2,-3.06);CUR.add(h);for(const s of[-1,1])mesh(sph(0.22),M('#FF8E72'),[s*0.15,0.08,0],[1,1,0.2],h);const t=mesh(new THREE.ConeGeometry(0.32,0.42,4),M('#FF8E72'),[0,-0.18,0],[1,1,0.2],h);t.rotation.z=Math.PI;}
+  mesh(new THREE.BoxGeometry(1.3,1.3,0.05),M('#ffffff'),[-2.7,4.2,-3.12]);
+  {const h=new THREE.Group();h.position.set(-2.7,4.2,-3.06);CUR.add(h);for(const s of[-1,1])mesh(sph(0.22),M('#FF8E72'),[s*0.15,0.08,0],[1,1,0.2],h);const t=mesh(new THREE.ConeGeometry(0.32,0.42,4),M('#FF8E72'),[0,-0.18,0],[1,1,0.2],h);t.rotation.z=Math.PI;}
   // bench under the woman + carrier on the floor
   const wd=M('#b87a45',{r:0.7});mesh(new THREE.BoxGeometry(2.6,0.14,0.9),wd,[-0.8,0.86,-1.45]);for(const x of[-1.9,0.3])mesh(new THREE.BoxGeometry(0.12,0.8,0.8),wd,[x,0.4,-1.45]);
   mesh(new THREE.BoxGeometry(0.9,0.6,0.6),M('#6698ED',{r:0.6}),[-2.4,0.3,0.4]);mesh(new THREE.BoxGeometry(0.5,0.4,0.03),M('#2d3a52'),[-2.4,0.3,0.71]);

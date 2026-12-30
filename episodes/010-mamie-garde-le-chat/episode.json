@@ -60,7 +60,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "ownerCU",
@@ -134,7 +135,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "phoneCU",
@@ -196,7 +198,8 @@
    "perso": "mamie",
    "app": true,
    "mood": "calm,smug",
-   "day": true
+   "day": true,
+   "hold": 0.8
   },
   {
    "shot": "petCU",
@@ -222,5 +225,8 @@
   "text": "Partage en famille,<br>traitements, vaccins.",
   "badge": "Gratuit"
  },
- "legende": "Mamie garde le chat ce week-end… avec les consignes sur un petit papier 🐱👵 Galia partage les soins avec toute la famille, elle ne donne pas de conseils. Gratuit. #chat #famille #santéanimale #galia"
+ "legende": "Mamie garde le chat ce week-end… avec les consignes sur un petit papier 🐱👵 Galia partage les soins avec toute la famille, elle ne donne pas de conseils. Gratuit. #chat #famille #santéanimale #galia",
+ "gap_line": 0.45,
+ "gap_beat": 0.7,
+ "end_secs": 3.5
 }

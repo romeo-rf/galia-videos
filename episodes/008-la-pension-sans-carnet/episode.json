@@ -41,7 +41,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "petCU",
@@ -59,7 +60,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "ownerCU",
@@ -133,7 +135,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "phoneCU",
@@ -194,7 +197,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "wide",
@@ -209,7 +213,8 @@
    ],
    "app": "vaccins",
    "mood": "calm,smug",
-   "day": true
+   "day": true,
+   "hold": 0.8
   },
   {
    "shot": "petCU",
@@ -235,5 +240,8 @@
   "text": "Vaccins, rappels,<br>carnet dans ta poche.",
   "badge": "Gratuit"
  },
- "legende": "Départ en vacances… et le carnet de vaccination est resté au fond d'un tiroir 🐶 Ton vétérinaire peut t'envoyer le carnet. Galia garde les vaccins dans ton téléphone, elle ne donne pas de conseils. Gratuit. #chien #pension #vacances #galia"
+ "legende": "Départ en vacances… et le carnet de vaccination est resté au fond d'un tiroir 🐶 Ton vétérinaire peut t'envoyer le carnet. Galia garde les vaccins dans ton téléphone, elle ne donne pas de conseils. Gratuit. #chien #pension #vacances #galia",
+ "gap_line": 0.45,
+ "gap_beat": 0.7,
+ "end_secs": 3.5
 }

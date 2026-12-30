@@ -22,7 +22,7 @@
      "audio": "o1.mp3"
     }
    ],
-   "title": "Adopter un chat : <span class='y'>épisode 1</span>",
+   "title": "Adoption : <span class='y'>épisode 1</span>",
    "mood": "worried",
    "zoom": [
     0,
@@ -65,7 +65,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "ownerCU",
@@ -102,7 +103,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "wide",
@@ -134,7 +136,8 @@
     0,
     0.08
    ],
-   "papiers": true
+   "papiers": true,
+   "hold": 0.4
   },
   {
    "shot": "ownerCU",
@@ -168,7 +171,8 @@
    "zoom": [
     0,
     0.08
-   ]
+   ],
+   "hold": 0.4
   },
   {
    "shot": "ownerCU",
@@ -186,6 +190,41 @@
     0,
     0.12
    ]
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "salon",
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[determined]",
+     "text": "Bon. Je vais tout ranger dans une boîte. Une boîte que je ne perdrai pas.",
+     "audio": "o5.mp3"
+    }
+   ]
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Elle a dit ça pour ses clés, aussi.",
+     "audio": "c6.mp3"
+    }
+   ],
+   "hold": 0.4
   },
   {
    "shot": "petCU",
@@ -210,5 +249,8 @@
   "text": "Épisode 2 :<br>le premier rendez-vous.",
   "badge": "Épisode 1/2"
  },
- "legende": "Adopter un chat, épisode 1 : on repart avec une pochette de papiers… et aucune idée d'où la ranger 🐱 Suite demain. #adoption #chat #refuge #galia"
+ "legende": "Adopter un chat, épisode 1 : on repart avec une pochette de papiers… et aucune idée d'où la ranger 🐱 Suite demain. #adoption #chat #refuge #galia",
+ "gap_line": 0.45,
+ "gap_beat": 0.7,
+ "end_secs": 3.5
 }

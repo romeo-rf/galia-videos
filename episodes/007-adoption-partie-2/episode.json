@@ -22,13 +22,14 @@
      "audio": "c1.mp3"
     }
    ],
-   "title": "Adopter un chat : <span class='y'>épisode 2</span>",
+   "title": "Adoption : <span class='y'>épisode 2</span>",
    "mood": "deadpan",
    "zoom": [
     0,
     0.1
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "wide",
@@ -60,7 +61,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "ownerCU",
@@ -97,7 +99,8 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
   },
   {
    "shot": "ownerCU",
@@ -171,7 +174,26 @@
     0,
     0.08
    ],
-   "day": true
+   "day": true,
+   "hold": 0.4
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "veto",
+   "day": true,
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[sheepish]",
+     "text": "Promis, docteur. Cette fois, je m'organise.",
+     "audio": "o3.mp3"
+    }
+   ]
   },
   {
    "shot": "wide",
@@ -186,7 +208,8 @@
    ],
    "app": "fiche",
    "mood": "calm,smug",
-   "day": true
+   "day": true,
+   "hold": 0.8
   },
   {
    "shot": "petCU",
@@ -212,5 +235,8 @@
   "text": "Le carnet de santé<br>de ton animal, dans ta poche.",
   "badge": "Gratuit"
  },
- "legende": "Adopter un chat, épisode 2 : le premier rendez-vous chez le véto… sans le carnet 🐱 Le vétérinaire et le refuge peuvent retrouver les vaccins faits. Galia garde le carnet au même endroit, elle ne donne pas de conseils. Gratuit. #adoption #chat #santéanimale #galia"
+ "legende": "Adopter un chat, épisode 2 : le premier rendez-vous chez le véto… sans le carnet 🐱 Le vétérinaire et le refuge peuvent retrouver les vaccins faits. Galia garde le carnet au même endroit, elle ne donne pas de conseils. Gratuit. #adoption #chat #santéanimale #galia",
+ "gap_line": 0.45,
+ "gap_beat": 0.7,
+ "end_secs": 3.5
 }
