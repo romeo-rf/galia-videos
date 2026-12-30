@@ -36,6 +36,7 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 - [2026-12-29] Voix : Gaston = Barbu `z7CsRcSt1mjWPk2rlNTR`, elle = Manon `PAkyj7pUBjJ55Frp5XIJ`, compagnon (téléphone) = Basile `Plzju78RSY0L8LE5GEyH`.
 - [2026-12-30] Voix du chat = Gaspard (Theatrical and Wry, bibliothèque ElevenLabs) `33ritDQDbehrbmfcJgxF`, distincte de Gaston — Roméo a choisi « une voix de la bibliothèque » (épisode 002).
 - [2026-12-29] Le plan gratuit ElevenLabs n'autorise pas l'usage commercial : plan Starter nécessaire pour publier.
+- [2026-12-30] Compte ElevenLabs passé au plan **Starter** : usage commercial autorisé, et plus de refus « Free generations are busy » ; les prises s'enchaînent sans attendre — « j'ai pris l'abonnement ElevenLabs » (épisode 002).
 
 ## Visuel et marque
 - [2026-12-29] L'écran de l'appli est une **vraie** capture de Galia (`engine/web/app-accueil.png`, issue de galia-pet.fr), jamais une maquette inventée — « le visuel ne correspond pas à l'application et aux couleurs ».
