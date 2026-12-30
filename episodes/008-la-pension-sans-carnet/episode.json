@@ -1,0 +1,240 @@
+{
+ "id": "008-la-pension-sans-carnet",
+ "titre": "Départ en vacances sans le carnet",
+ "sujet": "vaccins",
+ "animal": "chien",
+ "douleur": "Le jour de partir, la pension demande le carnet de vaccination, et il est introuvable.",
+ "fonction_galia": "Carnet de vaccination dans le téléphone, à montrer à la pension",
+ "beats": [
+  {
+   "shot": "hook",
+   "scene": "chambre",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[rushing, then freezing]",
+     "text": "Valise, croquettes, laisse… Et son carnet de vaccination ? Il est où ?",
+     "audio": "o1.mp3"
+    }
+   ],
+   "title": "Départ en vacances… <span class='y'>sans le carnet</span>",
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.18
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "chambre",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Dans le tiroir. Sous les factures. Avec un ticket de caisse de 2019.",
+     "audio": "g1.mp3"
+    }
+   ],
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[excited, to the camera]",
+     "text": "Une pension ! Des copains, des croquettes, pas de bain… Le rêve.",
+     "audio": "g2.mp3"
+    }
+   ],
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[cheerful, professional]",
+     "text": "Bonjour ! Il me faut son carnet de vaccination, s'il vous plaît.",
+     "audio": "p1.mp3"
+    }
+   ],
+   "perso": "pension",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[embarrassed, hopeful]",
+     "text": "Je l'ai oublié… Mais je vous promets qu'il est à jour !",
+     "audio": "o2.mp3"
+    }
+   ],
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[apologetic but firm]",
+     "text": "Désolée, sans preuve, je ne peux pas le prendre.",
+     "audio": "p2.mp3"
+    }
+   ],
+   "perso": "pension",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[delighted, to the camera]",
+     "text": "Vacances annulées. Pour eux. Moi, ça me va très bien.",
+     "audio": "g3.mp3"
+    }
+   ],
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "phoneCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[pleading]",
+     "text": "Bonjour, vous pouvez m'envoyer son carnet de vaccination ? C'est urgent…",
+     "audio": "o3.mp3"
+    },
+    {
+     "who": "p",
+     "tag": "[friendly, professional]",
+     "text": "Je vous l'envoie par mail tout de suite.",
+     "audio": "k1.mp3"
+    }
+   ],
+   "mood": "phone",
+   "zoom": [
+    0,
+    0.35
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[relieved, cheerful]",
+     "text": "C'est bon, tout est à jour. Bonnes vacances !",
+     "audio": "p3.mp3"
+    }
+   ],
+   "perso": "pension",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[disappointed, deadpan]",
+     "text": "Ah. Donc on y va vraiment.",
+     "audio": "g4.mp3"
+    }
+   ],
+   "mood": "sad",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "wide",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[calm, a bit smug]",
+     "text": "L'année d'après, ses vaccins étaient dans Galia. Elle a montré son téléphone, et c'était réglé.",
+     "ding": 3.2,
+     "audio": "g5.mp3"
+    }
+   ],
+   "app": true,
+   "mood": "calm,smug",
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "pension",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[sighs, mock-sad]",
+     "text": "Moi qui comptais sur un deuxième oubli.",
+     "audio": "g6.mp3"
+    }
+   ],
+   "mood": "sad",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  }
+ ],
+ "end": {
+  "logo": "Galia",
+  "text": "Vaccins, rappels,<br>carnet dans ta poche.",
+  "badge": "Gratuit"
+ },
+ "legende": "Départ en vacances… et le carnet de vaccination est resté au fond d'un tiroir 🐶 Ton vétérinaire peut t'envoyer le carnet. Galia garde les vaccins dans ton téléphone, elle ne donne pas de conseils. Gratuit. #chien #pension #vacances #galia"
+}

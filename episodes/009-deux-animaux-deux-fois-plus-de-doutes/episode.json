@@ -1,0 +1,228 @@
+{
+ "id": "009-deux-animaux-deux-fois-plus-de-doutes",
+ "titre": "Deux animaux, deux fois plus de doutes",
+ "sujet": "famille",
+ "animal": "chat",
+ "animaux": [
+  "chat",
+  "chien"
+ ],
+ "douleur": "Avec deux animaux, on ne sait plus qui a quel soin, ni quand.",
+ "fonction_galia": "« À faire aujourd'hui » : la liste de chaque animal, au même endroit (vraie capture de l'accueil)",
+ "beats": [
+  {
+   "shot": "hook",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[confused, thinking out loud]",
+     "text": "Alors… le traitement du matin, c'est pour le chat ou pour le chien ?",
+     "audio": "o1.mp3"
+    }
+   ],
+   "title": "Deux animaux, <span class='y'>deux fois plus de doutes</span>",
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.18
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Pas moi. Moi, c'est le soir. Je crois.",
+     "audio": "c1.mp3"
+    }
+   ],
+   "animal": "chat",
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[unsure, a bit dumb]",
+     "text": "Moi, c'est le matin. Ou c'était la semaine dernière.",
+     "audio": "g1.mp3"
+    }
+   ],
+   "animal": "chien",
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[exasperated]",
+     "text": "Vous ne m'aidez pas du tout, tous les deux.",
+     "audio": "o2.mp3"
+    }
+   ],
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan]",
+     "text": "On n'est pas payés pour ça.",
+     "audio": "c2.mp3"
+    }
+   ],
+   "animal": "chat",
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "phoneCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[embarrassed, polite]",
+     "text": "Bonjour, je voudrais savoir lequel de mes deux a un traitement en ce moment…",
+     "audio": "o3.mp3"
+    },
+    {
+     "who": "p",
+     "tag": "[friendly, professional]",
+     "text": "Je regarde… c'est le chien. Et le chat a son rappel de vaccin le mois prochain.",
+     "audio": "k1.mp3"
+    }
+   ],
+   "mood": "phone",
+   "zoom": [
+    0,
+    0.35
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "parc",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[proud, to the camera]",
+     "text": "Ça, c'était jeudi. Vendredi, elle a rappelé. Pour le vermifuge du chat.",
+     "audio": "g2.mp3"
+    }
+   ],
+   "animal": "chien",
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[tired, thinking out loud]",
+     "text": "Et le rappel du chat… c'était le mois prochain, ou le mois dernier ?",
+     "audio": "o4.mp3"
+    }
+   ],
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ]
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Elle recommence.",
+     "audio": "c3.mp3"
+    }
+   ],
+   "animal": "chat",
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ]
+  },
+  {
+   "shot": "wide",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[calm, a bit smug]",
+     "text": "Depuis, dans Galia, chacun a sa liste. « À faire aujourd'hui » : elle voit qui, quoi, et quand.",
+     "ding": 3.4,
+     "audio": "c4.mp3"
+    }
+   ],
+   "animal": "chat",
+   "app": true,
+   "mood": "calm,smug",
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[satisfied, slow]",
+     "text": "Et nous, on a enfin le droit de ne rien savoir.",
+     "audio": "c5.mp3"
+    }
+   ],
+   "animal": "chat",
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  }
+ ],
+ "end": {
+  "logo": "Galia",
+  "text": "Tous tes animaux,<br>une seule appli.",
+  "badge": "Gratuit"
+ },
+ "legende": "Deux animaux, deux fois plus de doutes 🐱🐶 Le traitement du matin, c'est pour qui ? En cas de doute, appelle ton vétérinaire et ne donne jamais le soin d'un animal à un autre. Galia garde la liste de chacun, elle ne donne pas de conseils. Gratuit. #chat #chien #santéanimale #galia"
+}

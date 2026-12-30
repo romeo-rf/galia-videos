@@ -16,6 +16,7 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 - [2026-12-30] Pour plus de réalisme, on peut ajouter des personnages (pet-sitter, clinique, famille) — « n'hésite pas à ajouter d'autres personnages ».
 - [2026-12-30] **Un seul animal** dans une vidéo de 30 secondes : chien et chat ensemble, c'est trop — « il y a un chien et un chat, ce qui est trop pour la vidéo ; pour une vidéo plus longue ça aurait pu marcher » (retour sur 003).
 - [2026-12-30] Une vidéo peut être plus longue, ou une histoire en plusieurs parties : la partie 1 finit sur la douleur et « À suivre… », la dernière partie apporte Galia (champ `serie` de l'épisode) — « une vidéo qui commence avec une histoire et se termine sur une autre ».
+- [2026-12-30] Vidéos longues de 60 à 90 s pour raconter une vraie histoire (adoption, départ en vacances, plusieurs animaux) : là, on peut changer de lieu quand l'histoire avance et avoir deux animaux — « fais des vidéos de 60 à 90 pour vraiment avoir le temps de raconter une histoire qui change de scène » (lot 006-010).
 - [2026-12-30] On peut préparer les vidéos d'avance, par lots de 3 à 5 scripts validés ensemble — pour qu'un retour sur une vidéo publiée ne force pas à refaire tout un stock.
 
 ## Sécurité et promesses

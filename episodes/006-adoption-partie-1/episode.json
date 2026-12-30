@@ -1,0 +1,214 @@
+{
+ "id": "006-adoption-partie-1",
+ "titre": "Adopter un chat (épisode 1)",
+ "sujet": "adoption",
+ "serie": {
+  "nom": "adoption",
+  "partie": 1,
+  "sur": 2
+ },
+ "animal": "chat",
+ "douleur": "À l'adoption, on repart avec une pochette de papiers (carnet, vaccins, puce) qu'on ne sait pas où ranger.",
+ "fonction_galia": "(épisode 1 : la douleur seulement — la solution arrive dans l'épisode 2)",
+ "beats": [
+  {
+   "shot": "hook",
+   "scene": "refuge",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[excited, then puzzled]",
+     "text": "Ça y est, on l'adopte ! Et… toute cette pochette, c'est quoi ?",
+     "audio": "o1.mp3"
+    }
+   ],
+   "title": "Adopter un chat : <span class='y'>épisode 1</span>",
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.18
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "refuge",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[cheerful, fast]",
+     "text": "Son carnet, ses vaccins, son vermifuge, le papier de sa puce… Gardez bien tout ça !",
+     "audio": "b1.mp3"
+    }
+   ],
+   "perso": "benevole",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "refuge",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Moi, je garde surtout mes distances.",
+     "audio": "c1.mp3"
+    }
+   ],
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "refuge",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[cheerful, a bit hesitant]",
+     "text": "Et lui, c'est Pacha. Il est… comment dire… indépendant.",
+     "audio": "b2.mp3"
+    }
+   ],
+   "perso": "benevole",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "refuge",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[offended, dry]",
+     "text": "Je préfère « sélectif ».",
+     "audio": "c2.mp3"
+    }
+   ],
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "wide",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[overwhelmed, sorting papers]",
+     "text": "Bon. Le carnet, le certificat, la facture… Je range tout ça où, moi ?",
+     "audio": "o2.mp3"
+    }
+   ],
+   "mood": "worried",
+   "papiers": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[smug]",
+     "text": "Spoiler : sous le canapé. Le rangement, c'est mon rayon.",
+     "audio": "c3.mp3"
+    }
+   ],
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "papiers": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[searching, worried]",
+     "text": "Le papier des vaccins était dans la pochette… Et la pochette, elle est où ?",
+     "audio": "o3.mp3"
+    }
+   ],
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ]
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Je ne dis rien. Mais elle brûle.",
+     "audio": "c4.mp3"
+    }
+   ],
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ]
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[thinking out loud, worried]",
+     "text": "Et le véto veut le voir dans quinze jours… Il faut apporter quoi, déjà ?",
+     "audio": "o4.mp3"
+    }
+   ],
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ]
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[dramatic whisper]",
+     "text": "Elle ne sait pas encore. Moi, je sais : il y aura une boîte de transport.",
+     "audio": "c5.mp3"
+    }
+   ],
+   "mood": "sad",
+   "zoom": [
+    0,
+    0.12
+   ]
+  }
+ ],
+ "end": {
+  "logo": "À suivre…",
+  "text": "Épisode 2 :<br>le premier rendez-vous.",
+  "badge": "Épisode 1/2"
+ },
+ "legende": "Adopter un chat, épisode 1 : on repart avec une pochette de papiers… et aucune idée d'où la ranger 🐱 Suite demain. #adoption #chat #refuge #galia"
+}

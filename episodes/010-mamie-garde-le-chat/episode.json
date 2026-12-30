@@ -1,0 +1,226 @@
+{
+ "id": "010-mamie-garde-le-chat",
+ "titre": "Mamie garde le chat",
+ "sujet": "partage",
+ "animal": "chat",
+ "douleur": "Mamie garde le chat le week-end ; les consignes sur un petit papier se perdent.",
+ "fonction_galia": "Partage dans le Cercle : Mamie voit et coche le traitement du jour",
+ "beats": [
+  {
+   "shot": "hook",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[warm, a bit worried]",
+     "text": "Mamie, je t'ai tout écrit : ses croquettes, son traitement, son rendez-vous… sur ce petit papier.",
+     "audio": "o1.mp3"
+    }
+   ],
+   "title": "Mamie garde le chat <span class='y'>ce week-end</span>",
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.18
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[old lady, confident, warm]",
+     "text": "Ne t'inquiète pas, ma chérie. J'ai élevé trois enfants et quatre chiens.",
+     "audio": "m1.mp3"
+    }
+   ],
+   "perso": "mamie",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Elle a aussi perdu trois paires de lunettes cette semaine.",
+     "audio": "c1.mp3"
+    }
+   ],
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[insisting, gentle]",
+     "text": "Et au moindre doute, tu appelles son véto, d'accord ?",
+     "audio": "o2.mp3"
+    }
+   ],
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[old lady, dismissive]",
+     "text": "Oui, oui, oui.",
+     "audio": "m2.mp3"
+    }
+   ],
+   "perso": "mamie",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[old lady, puzzled]",
+     "text": "Bon… ce petit papier… je l'ai mis où ?",
+     "audio": "m3.mp3"
+    }
+   ],
+   "perso": "mamie",
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[smug]",
+     "text": "Dans la poche du manteau. Celui qui est au pressing.",
+     "audio": "c2.mp3"
+    }
+   ],
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "phoneCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[old lady, on the phone, loud]",
+     "text": "Allô, ma chérie ? C'est quoi, déjà, pour son traitement ?",
+     "audio": "m4.mp3"
+    },
+    {
+     "who": "p",
+     "tag": "[patient, warm]",
+     "text": "Attends, Mamie, je t'ajoute dans le Cercle de Galia. Tu vas tout voir.",
+     "audio": "t1.mp3"
+    }
+   ],
+   "perso": "mamie",
+   "app": "cercle",
+   "mood": "phone",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[old lady, delighted]",
+     "text": "Oh ! Et c'est écrit en gros, en plus !",
+     "audio": "m5.mp3"
+    }
+   ],
+   "perso": "mamie",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "wide",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[calm, a bit smug]",
+     "text": "Depuis, Mamie voit tout dans Galia. Elle coche, et tout le monde sait que c'est fait.",
+     "ding": 3.3,
+     "audio": "c3.mp3"
+    }
+   ],
+   "perso": "mamie",
+   "app": true,
+   "mood": "calm,smug",
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "cuisine",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[sighs, mock-sad]",
+     "text": "Elle perd toujours ses lunettes. Mais plus mes rendez-vous.",
+     "audio": "c4.mp3"
+    }
+   ],
+   "mood": "sad",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  }
+ ],
+ "end": {
+  "logo": "Galia",
+  "text": "Partage en famille,<br>traitements, vaccins.",
+  "badge": "Gratuit"
+ },
+ "legende": "Mamie garde le chat ce week-end… avec les consignes sur un petit papier 🐱👵 Galia partage les soins avec toute la famille, elle ne donne pas de conseils. Gratuit. #chat #famille #santéanimale #galia"
+}

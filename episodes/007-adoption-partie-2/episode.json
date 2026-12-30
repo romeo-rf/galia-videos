@@ -1,0 +1,217 @@
+{
+ "id": "007-adoption-partie-2",
+ "titre": "Adopter un chat (épisode 2)",
+ "sujet": "adoption",
+ "serie": {
+  "nom": "adoption",
+  "partie": 2,
+  "sur": 2
+ },
+ "animal": "chat",
+ "douleur": "Au premier rendez-vous, le vétérinaire demande les vaccins faits au refuge : le papier est introuvable.",
+ "fonction_galia": "Le carnet de santé dans le téléphone : vaccins et papiers au même endroit",
+ "beats": [
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, summarizing to the camera]",
+     "text": "Résumé : j'ai été adopté. Aujourd'hui, c'est le véto. Personne ne m'a demandé mon avis.",
+     "audio": "c1.mp3"
+    }
+   ],
+   "title": "Adopter un chat : <span class='y'>épisode 2</span>",
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "wide",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[panicked, searching]",
+     "text": "Le carnet… le carnet… Il était là hier !",
+     "audio": "o1.mp3"
+    }
+   ],
+   "mood": "worried",
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[smug, slow]",
+     "text": "Il est sous le canapé. Mais je ne parle pas aux gens qui tiennent une boîte de transport.",
+     "audio": "c2.mp3"
+    }
+   ],
+   "mood": "smug",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "veto",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[warm, professional]",
+     "text": "Bonjour Pacha ! On va juste l'examiner et faire le point.",
+     "audio": "v1.mp3"
+    }
+   ],
+   "perso": "veto",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "veto",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[suspicious, to the camera]",
+     "text": "« Juste ». Ils disent tous « juste ».",
+     "audio": "c3.mp3"
+    }
+   ],
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "veto",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[friendly, professional]",
+     "text": "Alors, il a eu quels vaccins au refuge, et quand ?",
+     "audio": "v2.mp3"
+    }
+   ],
+   "perso": "veto",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "veto",
+   "lines": [
+    {
+     "who": "w",
+     "tag": "[embarrassed]",
+     "text": "Euh… c'était écrit sur un papier. Que je n'ai pas.",
+     "audio": "o2.mp3"
+    }
+   ],
+   "mood": "worried",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  },
+  {
+   "shot": "ownerCU",
+   "scene": "veto",
+   "lines": [
+    {
+     "who": "s",
+     "tag": "[reassuring]",
+     "text": "Pas de panique, j'appelle le refuge. Mais gardez tout au même endroit, c'est plus simple.",
+     "audio": "v3.mp3"
+    }
+   ],
+   "perso": "veto",
+   "mood": "calm",
+   "zoom": [
+    0,
+    0.1
+   ],
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "veto",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[deadpan, to the camera]",
+     "text": "Au même endroit. Comme moi : sous le canapé.",
+     "audio": "c4.mp3"
+    }
+   ],
+   "mood": "deadpan",
+   "zoom": [
+    0,
+    0.08
+   ],
+   "day": true
+  },
+  {
+   "shot": "wide",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[calm, a bit smug]",
+     "text": "Depuis, son carnet est dans Galia : ses vaccins, ses visites, les papiers en photo. Tout au même endroit.",
+     "ding": 3.0,
+     "audio": "c5.mp3"
+    }
+   ],
+   "app": true,
+   "mood": "calm,smug",
+   "day": true
+  },
+  {
+   "shot": "petCU",
+   "scene": "salon",
+   "lines": [
+    {
+     "who": "d",
+     "tag": "[sighs, mock-sad]",
+     "text": "La seule chose que Galia ne fait pas : me faire aimer la boîte de transport.",
+     "audio": "c6.mp3"
+    }
+   ],
+   "mood": "sad",
+   "zoom": [
+    0,
+    0.12
+   ],
+   "day": true
+  }
+ ],
+ "end": {
+  "logo": "Galia",
+  "text": "Le carnet de santé<br>de ton animal, dans ta poche.",
+  "badge": "Gratuit"
+ },
+ "legende": "Adopter un chat, épisode 2 : le premier rendez-vous chez le véto… sans le carnet 🐱 Le vétérinaire et le refuge peuvent retrouver les vaccins faits. Galia garde le carnet au même endroit, elle ne donne pas de conseils. Gratuit. #adoption #chat #santéanimale #galia"
+}
