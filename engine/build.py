@@ -124,7 +124,7 @@ for i in range(N):
     t = i / FPS
     bt = next(b for b in beats if t < b['t1'] or b is beats[-1])
     u = (t - bt['t0']) / max(0.01, bt['t1'] - bt['t0'])
-    P = {'t': round(t, 3), 'shot': bt['shot'], 'day': bool(bt.get('day')),
+    P = {'t': round(t, 3), 'shot': bt['shot'], 'day': bool(bt.get('day')), 'scene': bt.get('scene', 'salon'), 'animal': E.get('animal', 'chien'),
          'om': round(float(env['w'][i]), 3), 'dm': round(float(env['d'][i]), 3),
          'wOpen': blink(t, 0.4), 'wWorry': 0.45, 'wLook': [0.2, -0.6],
          'wTilt': 0.12 + 0.03 * math.sin(t * 1.3) + env['w'][i] * 0.03, 'wTurn': 0.05 * math.sin(t * 0.7), 'wRoll': 0.05 + 0.03 * math.sin(t * 0.9),

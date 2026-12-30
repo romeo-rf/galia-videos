@@ -8,7 +8,7 @@ Ce repo produit les vidéos courtes de Galia (Instagram Reels, TikTok, YouTube S
 
 ## Fabriquer un épisode
 - Un épisode = un dossier `episodes/NNN-titre-court/` avec `episode.json` (le script) et `audio/` (une prise par réplique).
-- `episode.json` : une liste de `beats` (un beat = un plan). Champs d'un beat : `shot` (`hook`, `dogCU`, `ownerCU`, `phoneCU`, `wide`), `mood` (`worried`, `phone`, `calm`, `deadpan`, `smug`, `sad`, combinables avec une virgule), `zoom` [début, fin], `day`, `app`, `title`, `hold` (secondes de silence après le plan), `lines`.
+- `episode.json` : `animal` (`chien` par défaut, ou `chat`) et une liste de `beats` (un beat = un plan). Champs d'un beat : `shot` (`hook`, `petCU` — alias `dogCU` —, `ownerCU`, `phoneCU`, `wide`), `scene` (`salon` par défaut, `cuisine`, `veto`, `parc`, `chambre`), `mood` (`worried`, `phone`, `calm`, `deadpan`, `smug`, `sad`, combinables avec une virgule), `zoom` [début, fin], `day`, `app`, `title`, `hold` (secondes de silence après le plan), `lines`.
 - Champs d'une réplique : `who` (`w` elle, `wo` elle hors champ, `d` l'animal, `p` le compagnon au téléphone), `text`, `tag` (indications de jeu ElevenLabs), `audio` (nom du fichier), et en option `trim` [a, b], `face` (expression), `ding` (seconde où la coche de l'appli apparaît).
 - Le chronométrage est automatique : on n'écrit jamais de temps à la main, sauf `trim` et `ding`.
 

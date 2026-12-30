@@ -14,12 +14,15 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 
 ## Sécurité et promesses
 - [2026-12-29] Aucune dose, aucun diagnostic, aucun nom de médicament montré ou prononcé. Le réflexe montré en cas de doute : appeler le vétérinaire.
+- [2026-12-30] Exception : les noms de médicaments visibles sur la **vraie** capture de l'appli (`app-accueil.png`) sont acceptés ; on n'en écrit ni n'en prononce aucun dans le script, les sous-titres ou la légende — « garde la capture, je m'en fous que ça soit un vrai médicament » (retour sur l'épisode 002).
 - [2026-12-29] Galia **enregistre et partage**, elle ne donne pas de conseils médicaux : la légende le rappelle.
 - [2026-12-29] « Gratuit » est la seule promesse de prix autorisée.
 
 ## Personnages et animation
 - [2026-12-29] Les corps restent fixes : seuls la tête, la bouche, les yeux, les sourcils et les oreilles bougent — « juste la bouche et la tête c'est suffisant ».
 - [2026-12-29] Le dynamisme vient des changements de plan, des zooms lents sur celui qui parle et des changements de lieu.
+- [2026-12-30] Varier les décors : le moteur a `salon`, `cuisine`, `veto`, `parc`, `chambre` (champ `scene` du beat) ; viser au moins 3 lieux par vidéo — « je veux que l'on crée d'autres scènes » (retour sur l'épisode 002).
+- [2026-12-30] Deux animaux : Gaston le chien et un chat tigré gris (champ `animal` de l'épisode, `chien` ou `chat`) ; alterner, les chats étant majoritaires dans la base Galia — « créer un chat est une bonne idée » (retour sur l'épisode 002).
 - [2026-12-29] Style cartoon simple (réf. Werewolf Undercover) : pas trop de détails — « trop de détail sur le chien et la femme ».
 - [2026-12-29] La propriétaire est une femme blanche, cheveux châtain foncé lisses avec chignon, yeux blancs à pupille noire, sourcils épais, boucles d'oreilles perles (réf. image fournie par Roméo).
 - [2026-12-29] Quand un personnage tient un objet, cacher le bras au repos du même côté : jamais trois bras — « elle a 3 bras ».
@@ -31,6 +34,7 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 - [2026-12-29] Les prises ElevenLabs répètent parfois un mot (« Bonjour. Bonjour. », « Mince ! Mince ! ») : retranscrire chaque prise et couper avec `trim` si le texte ne correspond pas.
 - [2026-12-29] Lancer les générations une par une : en parallèle, le plan gratuit refuse (« Free generations are busy »).
 - [2026-12-29] Voix : Gaston = Barbu `z7CsRcSt1mjWPk2rlNTR`, elle = Manon `PAkyj7pUBjJ55Frp5XIJ`, compagnon (téléphone) = Basile `Plzju78RSY0L8LE5GEyH`.
+- [2026-12-30] Voix du chat = Gaspard (Theatrical and Wry, bibliothèque ElevenLabs) `33ritDQDbehrbmfcJgxF`, distincte de Gaston — Roméo a choisi « une voix de la bibliothèque » (épisode 002).
 - [2026-12-29] Le plan gratuit ElevenLabs n'autorise pas l'usage commercial : plan Starter nécessaire pour publier.
 
 ## Visuel et marque
