@@ -104,6 +104,7 @@ for L_ in placed:
             if f < N: env[spk][f] = min(1, max(0, (db + 42) / 24))
     pre = "<i>(au téléphone)</i> " if spk == 'p' else ""
     for a, b, txt in chunks(L_['text'], voiced(x)):
+        txt = txt.replace('« ', '«\u00a0').replace(' »', '\u00a0»').replace(' ?', '\u00a0?').replace(' !', '\u00a0!').replace(' :', '\u00a0:')  # French spacing never breaks a line
         for f in range(int((L_['start'] + a) * FPS), int((L_['start'] + b) * FPS) + 4):
             if 0 <= f < N: subs[f] = f"<span class='{CLS[spk]}'>{pre}{txt}</span>"
     if L_.get('ding'): dings.append(L_['start'] + L_['ding'])
