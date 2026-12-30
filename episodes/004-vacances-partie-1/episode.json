@@ -1,0 +1,30 @@
+{
+  "id": "004-vacances-partie-1",
+  "titre": "Je garde le chien (partie 1)",
+  "sujet": "partage",
+  "serie": {"nom": "vacances", "partie": 1, "sur": 2},
+  "animal": "chien",
+  "douleur": "La propriétaire part en vacances ; la pet-sitter ne sait pas quel traitement donner le matin.",
+  "fonction_galia": "(partie 1 : la douleur seulement — la solution arrive dans la partie 2)",
+  "beats": [
+    {"shot": "hook", "scene": "cuisine", "perso": "sitter", "mood": "worried", "zoom": [0, 0.18],
+     "title": "Elle part en vacances.<br><span class='y'>Je garde son chien.</span>",
+     "lines": [{"who": "s", "audio": "s1.mp3", "tag": "[worried, thinking out loud]",
+                "text": "Elle m'a dit : « son traitement du matin, c'est facile. » Elle a oublié de me dire lequel."}]},
+    {"shot": "petCU", "scene": "cuisine", "mood": "deadpan", "zoom": [0, 0.08],
+     "lines": [{"who": "d", "audio": "g1.mp3", "tag": "[deadpan, to the camera]",
+                "text": "Elle a aussi oublié de lui dire que j'ai déjà mangé. Deux fois."}]},
+    {"shot": "phoneCU", "scene": "cuisine", "perso": "sitter", "mood": "phone", "zoom": [0, 0.45],
+     "lines": [
+       {"who": "s", "audio": "s2.mp3", "tag": "[hesitant]", "text": "Allô ? Pour son traitement du matin… c'est lequel ?"},
+       {"who": "p", "audio": "o1.mp3", "tag": "[rushed, noisy airport]", "text": "Dans le tiroir… non, le placard… Attends, j'embarque !"},
+       {"who": "s", "audio": "s3.mp3", "tag": "[flat, dismayed]", "text": "…Elle a raccroché.",
+        "face": {"wWorry": 0.7, "wOpen": 0.6, "wLook": [0.2, 0]}}
+     ]},
+    {"shot": "petCU", "scene": "salon", "mood": "calm", "zoom": [0, 0.1],
+     "lines": [{"who": "d", "audio": "g2.mp3", "tag": "[calm, wise]",
+                "text": "Règle numéro un : dans le doute, on appelle le véto. On ne donne rien au hasard."}]}
+  ],
+  "end": {"logo": "À suivre…", "text": "Comment on s'en sort ?<br>Partie 2 demain.", "badge": "Partie 1/2"},
+  "legende": "Elle part en vacances, je garde son chien… et personne ne sait quel traitement donner 😅 Partie 1/2. Dans le doute, appelle le vétérinaire et ne donne rien au hasard. #chien #petsitter #santéanimale #galia"
+}

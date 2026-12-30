@@ -11,6 +11,9 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 - [2026-12-29] Le scénario est validé par Roméo **avant** toute voix ou animation, pour économiser des tokens et des crédits.
 - [2026-12-29] Pas de réplique gratuite qui n'apporte rien (le « Bonjour » de Gaston a été retiré) — « le chien répète bonjour pour aucune raison ».
 - [2026-12-29] Galia arrive comme la solution à la fin, montrée sur un vrai écran ; une seule fonction par vidéo.
+- [2026-12-30] Pour plus de réalisme, on peut ajouter des personnages (pet-sitter, clinique, famille), plusieurs animaux et plusieurs décors dans une même vidéo — « n'hésite pas à ajouter d'autres personnages, d'autres scènes ou même d'autres animaux ».
+- [2026-12-30] Une vidéo peut être plus longue, ou une histoire en plusieurs parties : la partie 1 finit sur la douleur et « À suivre… », la dernière partie apporte Galia (champ `serie` de l'épisode) — « une vidéo qui commence avec une histoire et se termine sur une autre ».
+- [2026-12-30] On peut préparer les vidéos d'avance, par lots de 3 à 5 scripts validés ensemble — pour qu'un retour sur une vidéo publiée ne force pas à refaire tout un stock.
 
 ## Sécurité et promesses
 - [2026-12-29] Aucune dose, aucun diagnostic, aucun nom de médicament montré ou prononcé. Le réflexe montré en cas de doute : appeler le vétérinaire.
