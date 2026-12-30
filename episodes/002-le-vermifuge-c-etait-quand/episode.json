@@ -22,7 +22,7 @@
        {"who": "p", "audio": "p2.mp3", "tag": "[calm, helpful]", "text": "Appelle le véto, il aura la date."}
      ]},
     {"shot": "wide", "scene": "salon", "day": true, "app": true, "mood": "calm,smug",
-     "lines": [{"who": "d", "audio": "d2.mp3", "ding": 2.6, "tag": "[calm, a bit smug]",
+     "lines": [{"who": "d", "audio": "d2.mp3", "ding": 4.3, "tag": "[calm, a bit smug]",
                 "text": "Depuis, c'est noté dans Galia. Le jour venu, ça s'affiche, elle coche. Fini les devinettes."}]},
     {"shot": "petCU", "scene": "veto", "day": true, "mood": "sad", "zoom": [0, 0.12],
      "lines": [{"who": "d", "audio": "d3.mp3", "tag": "[sighs, resigned]",
