@@ -23,7 +23,7 @@
        {"who": "p", "audio": "v1.mp3", "tag": "[friendly, professional]", "text": "Je regarde son dossier… je vous envoie la date."}
      ]},
     {"shot": "wide", "scene": "salon", "day": true, "app": true, "animal": "chat", "mood": "calm,smug",
-     "lines": [{"who": "d", "audio": "c2.mp3", "ding": 1.6, "tag": "[calm, a bit smug]",
+     "lines": [{"who": "d", "audio": "c2.mp3", "ding": 1.7, "tag": "[calm, a bit smug]",
                 "text": "Depuis, chaque soin est noté dans Galia, avec sa date. Plus besoin de fouiller la poubelle."}]},
     {"shot": "petCU", "scene": "parc", "day": true, "animal": "chien", "mood": "sad", "zoom": [0, 0.12],
      "lines": [{"who": "d", "audio": "g2.mp3", "tag": "[sighs, mock-sad]",

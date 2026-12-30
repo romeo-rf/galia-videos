@@ -5,19 +5,19 @@
   "serie": {"nom": "vacances", "partie": 2, "sur": 2},
   "animal": "chien",
   "douleur": "Suite de la partie 1 : la pet-sitter ne sait pas quel traitement donner.",
-  "fonction_galia": "Partage avec la pet-sitter (le Cercle) : elle voit le traitement du jour et coche",
+  "fonction_galia": "Partage avec la pet-sitter (le Cercle, vraie capture « Vos partages ») : elle voit le traitement du jour et coche",
   "beats": [
     {"shot": "petCU", "scene": "salon", "mood": "deadpan", "zoom": [0, 0.1],
      "title": "Partie 2 :<br><span class='y'>la pet-sitter panique</span>",
      "lines": [{"who": "d", "audio": "g1.mp3", "tag": "[deadpan, summarizing to the camera]",
                 "text": "Résumé : elle est partie, la pet-sitter panique, et moi, j'ai toujours faim."}]},
-    {"shot": "phoneCU", "scene": "parc", "day": true, "mood": "phone", "zoom": [0, 0.4],
+    {"shot": "phoneCU", "scene": "parc", "day": true, "app": "cercle", "mood": "phone", "zoom": [0, 0.12],
      "lines": [
        {"who": "w", "audio": "o1.mp3", "tag": "[relieved, apologetic]", "text": "Pardon ! Je te partage tout dans Galia. Regarde ton téléphone."},
        {"who": "p", "audio": "s1.mp3", "tag": "[surprised, relieved]", "text": "Oh ! Tout y est : ce qu'il a, et à quelle heure."}
      ]},
     {"shot": "wide", "scene": "salon", "perso": "sitter", "day": true, "app": true, "mood": "calm,smug",
-     "lines": [{"who": "s", "audio": "s2.mp3", "ding": 1.2, "tag": "[pleased]",
+     "lines": [{"who": "s", "audio": "s2.mp3", "ding": 0.5, "tag": "[pleased]",
                 "text": "Je coche. Et elle voit que c'est fait, même depuis la plage."}]},
     {"shot": "petCU", "scene": "parc", "day": true, "mood": "sad", "zoom": [0, 0.12],
      "lines": [{"who": "d", "audio": "g2.mp3", "tag": "[sighs, mock-sad]",

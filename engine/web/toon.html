@@ -13,13 +13,14 @@ canvas{display:block}
 #app{position:absolute;inset:0;display:none;align-items:center;justify-content:center}
 .shot{position:relative;width:558px;height:1150px;margin-top:-240px;transform:rotate(-3deg);filter:drop-shadow(0 40px 60px rgba(0,0,0,.45))}
 .shot img{width:100%;height:100%;display:block}
+.shot.raw{width:520px;height:1128px;transform:translate(310px,120px) rotate(5deg) scale(.6);box-sizing:border-box;border:16px solid #15151b;border-radius:70px;overflow:hidden;background:#fff}.shot.raw img{object-fit:cover}.shot.raw #chk{display:none}
 #chk{position:absolute;left:468px;top:582px;width:42px;height:42px;border-radius:50%;background:#43a85a;color:#fff;font:700 28px 'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;transform:scale(0);transition:none}
 #end{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;background:rgba(26,43,69,.82);font-family:Pop,sans-serif;color:#fff;text-align:center}
 .eL{font-size:150px;color:#6698ED;line-height:1}.eT{font-size:72px;line-height:1.15;margin:40px 0}.eF{font-size:64px;background:#FFD166;color:#2a1a22;padding:14px 54px;border-radius:60px}
 </style></head><body>
 <div id="title"></div><div id="sub"></div>
 <div id="app"><div class="shot"><img src="app-accueil.png"><div id="chk">✓</div></div></div>
-<div id="end"><div class="eL">Galia</div><div class="eT">Traitements, vaccins,<br>partage en famille.</div><div class="eF">Gratuit</div></div>
+<img src="app-cercle.png" style="display:none"><div id="end"><div class="eL">Galia</div><div class="eT">Traitements, vaccins,<br>partage en famille.</div><div class="eF">Gratuit</div></div>
 <script type="module">
 import * as THREE from './three.module.js';
 const W=1080,H=1920;
@@ -349,7 +350,9 @@ window.renderFrame=(P)=>{
   const vis=new Set([P.animal||'chien',...(P.animaux||[])]);
   for(const k in PETS){const q=PETS[k];q.g.visible=vis.has(k);place(q.g,q===pet?(vis.size>1?SPOT_DUO:SPOT_MAIN):SPOT_2);if(q!==pet){q.head.rotation.set(0.05,0.35+0.05*Math.sin((P.t||0)*0.8),0);q.jaw.scale.y=0.3;}}
   setDay(!!P.day);phoneArm.visible=!!P.phone;phoneHead.visible=!!P.phone;wArmL.forEach(m=>m.visible=!P.phone);
-  document.getElementById('app').style.display=P.app?'flex':'none';{const c=document.getElementById('chk');const k=P.chk??0;c.style.transform=`scale(${k})`;}
+  document.getElementById('app').style.display=P.app?'flex':'none';
+  if(P.app){const im=document.querySelector('#app img'),sh=document.querySelector('#app .shot');const src=(typeof P.app==='string'&&P.app!=='accueil')?`app-${P.app}.png`:'app-accueil.png';
+    if(!im.src.endsWith(src))im.src=src;sh.classList.toggle('raw',src!=='app-accueil.png');}{const c=document.getElementById('chk');const k=P.chk??0;c.style.transform=`scale(${k})`;}
   document.getElementById('end').style.display=P.end?'flex':'none';if(P.end&&typeof P.end==='object'){const e=document.getElementById('end');if(e.dataset.k!==JSON.stringify(P.end)){e.dataset.k=JSON.stringify(P.end);e.querySelector('.eL').innerHTML=P.end.logo;e.querySelector('.eT').innerHTML=P.end.text;e.querySelector('.eF').innerHTML=P.end.badge;}}
   const t=P.t||0;
   setShot(P.shot||'wide',P.zoom||0);

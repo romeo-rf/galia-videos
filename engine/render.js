@@ -12,6 +12,7 @@ const fs = require('fs'); const [cfg, outdir, a, b, port = '8123'] = process.arg
   const F = JSON.parse(fs.readFileSync(cfg)); fs.mkdirSync(outdir, { recursive: true });
   for (let i = +a; i < Math.min(+b, F.length); i++) {
     await p.evaluate(P => window.renderFrame(P), F[i]);
+    await p.waitForFunction(() => [...document.images].every(im => im.complete && im.naturalWidth > 0), null, { timeout: 10000 });
     await p.screenshot({ path: `${outdir}/f${String(i).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 90 });
   }
   await br.close();

@@ -37,11 +37,13 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 - [2026-12-29] Les prises ElevenLabs répètent parfois un mot (« Bonjour. Bonjour. », « Mince ! Mince ! ») : retranscrire chaque prise et couper avec `trim` si le texte ne correspond pas.
 - [2026-12-29] Lancer les générations une par une : en parallèle, le plan gratuit refuse (« Free generations are busy »).
 - [2026-12-29] Voix : Gaston = Barbu `z7CsRcSt1mjWPk2rlNTR`, elle = Manon `PAkyj7pUBjJ55Frp5XIJ`, compagnon (téléphone) = Basile `Plzju78RSY0L8LE5GEyH`.
+- [2026-12-30] Voix de la pet-sitter = Paula M (bibliothèque) `r77acJhQ7tAysM3mQTBA` ; voix de la clinique vétérinaire au téléphone = Marine (bibliothèque) `6FXyooAOTqUK8m2HWm32`.
 - [2026-12-30] Voix du chat = Gaspard (Theatrical and Wry, bibliothèque ElevenLabs) `33ritDQDbehrbmfcJgxF`, distincte de Gaston — Roméo a choisi « une voix de la bibliothèque » (épisode 002).
 - [2026-12-29] Le plan gratuit ElevenLabs n'autorise pas l'usage commercial : plan Starter nécessaire pour publier.
 - [2026-12-30] Compte ElevenLabs passé au plan **Starter** : usage commercial autorisé, et plus de refus « Free generations are busy » ; les prises s'enchaînent sans attendre — « j'ai pris l'abonnement ElevenLabs » (épisode 002).
 
 ## Visuel et marque
 - [2026-12-29] L'écran de l'appli est une **vraie** capture de Galia (`engine/web/app-accueil.png`, issue de galia-pet.fr), jamais une maquette inventée — « le visuel ne correspond pas à l'application et aux couleurs ».
+- [2026-12-30] Deuxième vraie capture : l'écran du Cercle « Vos partages » (`engine/web/app-cercle.png`, fournie par Roméo) ; on la choisit avec `"app": "cercle"` sur le plan (sinon l'accueil). Pour une nouvelle fonction, demander une vraie capture à Roméo plutôt que réutiliser une capture qui ne la montre pas.
 - [2026-12-29] Couleurs de marque : bleu #6698ED, corail #FF8E72, jaune #FFD166, navy #1A2B45.
 - [2026-12-29] Format 9:16, 1080×1920 ; sous-titres dans la zone sûre, sur fond sombre (jaune = elle, blanc = l'animal, bleu = au téléphone).

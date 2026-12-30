@@ -139,7 +139,7 @@ for i in range(N):
     z0, z1 = bt.get('zoom', [0, 0]); P['zoom'] = round(z0 + (z1 - z0) * min(1, u), 4)
     if bt.get('title'): P['title'] = bt['title']
     if bt.get('app'):
-        P['app'] = True
+        P['app'] = bt['app'] if isinstance(bt['app'], str) else True
         td = next((d for d in dings if bt['t0'] <= d < bt['t1']), None)
         if td is not None:
             w = t - td
