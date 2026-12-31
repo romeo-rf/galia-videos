@@ -43,7 +43,7 @@ def voiced(x, thr_db=-40, min_sil=0.18):
 
 def chunks(text, segs):
     """Split text into sentences and spread them over the voiced time by length."""
-    parts = [p.strip() for p in re.findall(r'[.?!:…]*[^.?!:…]+[.?!:…]*', text) if p.strip()]
+    parts = [p.strip() for p in re.findall(r'[.?!:…]*[^.?!:…]+(?:[.?!:…]+(?:[\s\u00a0\u202f]*»)?)?', text) if p.strip()]
     if not parts: return []
     total = sum(b - a for a, b in segs); L = sum(len(p) for p in parts); out = []; acc = 0
     def at(frac):  # voiced-time fraction -> clip time
