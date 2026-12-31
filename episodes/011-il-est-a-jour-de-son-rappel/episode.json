@@ -1,0 +1,55 @@
+{
+ "id": "011-il-est-a-jour-de-son-rappel",
+ "titre": "Il est à jour de son rappel ?",
+ "sujet": "vaccins",
+ "animal": "chien",
+ "douleur": "Chez un nouveau vétérinaire, on lui demande si le chien est à jour de son rappel de vaccin : elle ne sait pas, et le carnet est resté à la maison.",
+ "fonction_galia": "Statut des vaccins : les jours restants avant chaque rappel (vraie capture Vaccins)",
+ "end": {"logo": "Galia", "text": "Vaccins, rappels,<br>carnet dans ta poche.", "badge": "Gratuit"},
+ "legende": "« Il est à jour de son rappel ? »… Euh 🐶 Ton vétérinaire habituel a la date de ses vaccins : appelle-le en cas de doute. Galia garde ses vaccins et les jours restants avant chaque rappel, elle ne donne pas de conseils. Gratuit. #chien #vaccin #santéanimale #galia",
+ "beats": [
+  {
+   "shot": "hook", "scene": "veto", "day": true, "mood": "worried", "zoom": [0, 0.08],
+   "title": "« Il est à jour ? »<br><span class='y'>Euh…</span>",
+   "lines": [
+    {"who": "w", "tag": "[hesitant, embarrassed]", "text": "Son dernier rappel ? Euh… l'an dernier. Ou celui d'avant ?", "audio": "o1.mp3"}
+   ]
+  },
+  {
+   "shot": "petCU", "scene": "veto", "day": true, "mood": "deadpan", "zoom": [0, 0.1], "hold": 0.3,
+   "lines": [
+    {"who": "d", "tag": "[deadpan, to the camera]", "text": "Elle connaît la date de mon anniversaire. Pas celle de mon vaccin.", "audio": "g1.mp3"}
+   ]
+  },
+  {
+   "shot": "ownerCU", "scene": "veto", "perso": "veto", "day": true, "mood": "calm", "zoom": [0, 0.06],
+   "lines": [
+    {"who": "s", "tag": "[warm, professional]", "text": "Ce n'est pas nous qui l'avons vacciné. Vous avez son carnet ?", "audio": "v1.mp3"}
+   ]
+  },
+  {
+   "shot": "ownerCU", "scene": "veto", "day": true, "mood": "worried", "zoom": [0, 0.06],
+   "lines": [
+    {"who": "w", "tag": "[sheepish, small voice]", "text": "Il est à la maison. Quelque part.", "audio": "o2.mp3"}
+   ]
+  },
+  {
+   "shot": "petCU", "scene": "veto", "day": true, "mood": "smug", "zoom": [0, 0.1], "hold": 0.3,
+   "lines": [
+    {"who": "d", "tag": "[dry, amused]", "text": "« Quelque part. » Chez nous, c'est une adresse.", "audio": "g2.mp3"}
+   ]
+  },
+  {
+   "shot": "wide", "scene": "veto", "day": true, "app": "vaccins", "mood": "calm,smug", "hold": 0.8,
+   "lines": [
+    {"who": "d", "tag": "[calm, a bit smug]", "text": "Depuis, ses vaccins sont dans Galia. Elle voit combien de jours il reste avant chaque rappel.", "audio": "g3.mp3"}
+   ]
+  },
+  {
+   "shot": "petCU", "scene": "veto", "day": true, "mood": "sad", "zoom": [0, 0.12],
+   "lines": [
+    {"who": "d", "tag": "[sighs, mock-sad]", "text": "Elle n'oublie plus le rappel. Juste la friandise d'après.", "audio": "g4.mp3"}
+   ]
+  }
+ ]
+}
