@@ -47,6 +47,9 @@ Format : `- [date] règle — pourquoi (retour d'origine)`
 - [2026-12-29] Le plan gratuit ElevenLabs n'autorise pas l'usage commercial : plan Starter nécessaire pour publier.
 - [2026-12-30] Compte ElevenLabs passé au plan **Starter** : usage commercial autorisé, et plus de refus « Free generations are busy » ; les prises s'enchaînent sans attendre — « j'ai pris l'abonnement ElevenLabs » (épisode 002).
 
+## Livraison
+- [2026-12-31] Chaque vidéo finie va **aussi sur le Drive**, dossier Galia › Vidéos TikTok (id `1P31nZBjdV3kSs9vq2zy0ptNb2VojXTUz`), en plus du repo GitHub : `engine/drive.sh out/NNN.mp4 NNN.mp4` fait une version de moins de 7 Mo, car le connecteur Drive refuse les fichiers au-delà d'environ 7,5 Mo ; Roméo a choisi cette version allégée — « mets les vidéos sur le drive en plus du repo github ».
+
 ## Visuel et marque
 - [2026-12-29] L'écran de l'appli est une **vraie** capture de Galia (`engine/web/app-accueil.png`, issue de galia-pet.fr), jamais une maquette inventée — « le visuel ne correspond pas à l'application et aux couleurs ».
 - [2026-12-30] Captures réelles fournies par Roméo : `app-vaccins.png` (écran Vaccins, **interface en espagnol**) et `app-fiche.png` (fiche de Nala) ; `"app": "vaccins"` / `"app": "fiche"`.

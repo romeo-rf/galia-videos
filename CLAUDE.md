@@ -15,6 +15,7 @@ Ce repo produit les vidéos courtes de Galia (Instagram Reels, TikTok, YouTube S
 ## Commandes
 - `engine/run.sh episodes/NNN-… check` : construit et rend 8 images clés (`out/keys_sheet.jpg`), en environ 2 minutes. À regarder avant le rendu complet.
 - `engine/run.sh episodes/NNN-…` : rendu complet et mp4 final (`out/NNN-….mp4`), en environ 10 minutes pour 30 secondes.
+- `engine/drive.sh out/NNN-….mp4 NNN-….mp4` : version de moins de 7 Mo à déposer sur le Drive (dossier Galia › Vidéos TikTok).
 - Dépendances : Python 3 avec numpy, ffmpeg, Node avec Playwright, Chrome (variables `PLAYWRIGHT` et `CHROME`).
 
 ## Modifier le moteur
