@@ -1,0 +1,44 @@
+{
+ "id": "012-le-rappel-oublie-avant-le-depart",
+ "titre": "Le rappel oublié avant le départ",
+ "sujet": "vaccins",
+ "animal": "chien",
+ "douleur": "Trois jours avant de partir en vacances avec son chien, elle lit « vaccins à jour exigés » sur la réservation et découvre que le rappel annuel est dépassé depuis octobre.",
+ "fonction_galia": "Rappels de vaccins : le compte à rebours avant chaque rappel, et une notification avant la date (vraie capture Vaccins)",
+ "end": {"logo": "Galia", "text": "Vaccins, rappels,<br>carnet dans ta poche.", "badge": "Gratuit"},
+ "legende": "Départ dans 3 jours… et le rappel de vaccin est dépassé depuis octobre 🐶 Ton vétérinaire peut te dire où en sont ses vaccins : appelle-le en cas de doute. Galia garde ses vaccins et te prévient avant chaque rappel, elle ne donne pas de conseils. Gratuit. #chien #vaccin #vacances #santéanimale #galia",
+ "beats": [
+  {
+   "shot": "hook", "scene": "chambre", "day": true, "mood": "worried", "zoom": [0, 0.08],
+   "title": "Départ <span class='y'>dans 3 jours…</span>",
+   "lines": [
+    {"who": "w", "tag": "[reading aloud, then worried]", "text": "« Chiens acceptés, vaccins à jour. » Son rappel… c'était en octobre. On est en janvier.", "audio": "o1.mp3"}
+   ]
+  },
+  {
+   "shot": "petCU", "scene": "chambre", "day": true, "mood": "deadpan", "zoom": [0, 0.1], "hold": 0.3,
+   "lines": [
+    {"who": "d", "tag": "[deadpan, to the camera]", "text": "Octobre. Le mois où elle a dit : « Je note ça quelque part. »", "audio": "g1.mp3"}
+   ]
+  },
+  {
+   "shot": "phoneCU", "scene": "chambre", "day": true, "mood": "phone",
+   "lines": [
+    {"who": "w", "tag": "[rushed, pleading]", "text": "Bonjour, il me faudrait un rendez-vous pour son rappel… avant samedi ?", "audio": "o2.mp3"},
+    {"who": "p", "tag": "[friendly, professional]", "text": "Jeudi, dix-huit heures. C'est le dernier créneau.", "audio": "c1.mp3"}
+   ]
+  },
+  {
+   "shot": "wide", "scene": "chambre", "day": true, "app": "vaccins", "mood": "calm,smug", "hold": 0.8,
+   "lines": [
+    {"who": "d", "tag": "[calm, a bit smug]", "text": "Depuis, ses vaccins sont dans Galia. Le compte à rebours avant chaque rappel, et une notif avant la date.", "audio": "g2.mp3"}
+   ]
+  },
+  {
+   "shot": "petCU", "scene": "chambre", "day": true, "mood": "sad", "zoom": [0, 0.12],
+   "lines": [
+    {"who": "d", "tag": "[sighs, mock-sad]", "text": "Dommage. J'aimais bien quand elle oubliait le véto.", "audio": "g3.mp3"}
+   ]
+  }
+ ]
+}
