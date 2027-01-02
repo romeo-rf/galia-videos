@@ -6,7 +6,7 @@ Varier chien / chat (les chats sont majoritaires dans la base Galia) et les lieu
 ## Traitements
 - [x] 001 — Qui a donné le cachet ? (double prise par deux membres de la famille) → cocher le traitement du jour, visible par tous
 - [ ] Le vermifuge oublié depuis des mois (« c'était quand, déjà ? ») → rappel du prochain vermifuge
-- [ ] La pipette antiparasitaire du chat : la date est sur une boîte jetée → historique des traitements
+- [x] 003 — La pipette antiparasitaire du chat : la date est sur une boîte jetée → historique des traitements
 - [ ] Traitement chronique pendant les vacances : la pet-sitter ne sait pas quoi faire → partage avec la pet-sitter
 
 ## Vaccins
