@@ -15,12 +15,13 @@ canvas{display:block}
 .shot{position:relative;width:558px;height:1150px;margin-top:-240px;transform:rotate(-3deg);filter:drop-shadow(0 40px 60px rgba(0,0,0,.45))}
 .shot img{width:100%;height:100%;display:block}
 .shot.raw{width:520px;height:1128px;transform:rotate(-3deg);box-sizing:border-box;border:16px solid #15151b;border-radius:70px;overflow:hidden;background:#fff}.shot.raw.side{transform:translate(310px,120px) rotate(5deg) scale(.6)}.shot.raw img{object-fit:cover}.shot.raw #chk{display:none}
+#rev{position:absolute;display:none;background:#fafafc}
 #chk{position:absolute;left:468px;top:582px;width:42px;height:42px;border-radius:50%;background:#43a85a;color:#fff;font:700 28px 'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;transform:scale(0);transition:none}
 #end{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;background:rgba(26,43,69,.82);font-family:Pop,sans-serif;color:#fff;text-align:center}
 .eL{font-size:150px;color:#6698ED;line-height:1}.eT{font-size:72px;line-height:1.15;margin:40px 0}.eF{font-size:64px;background:#FFD166;color:#2a1a22;padding:14px 54px;border-radius:60px}
 </style></head><body>
 <div id="title"></div><div id="sub"></div>
-<div id="app"><div class="shot"><img src="app-accueil.png"><div id="chk">✓</div></div></div>
+<div id="app"><div class="shot"><img src="app-accueil.png"><div id="chk">✓</div><div id="rev"></div></div></div>
 <img src="app-cercle.png" style="display:none"><img src="app-vaccins.png" style="display:none"><img src="app-fiche.png" style="display:none"><div id="end"><div class="eL">Galia</div><div class="eT">Traitements, vaccins,<br>partage en famille.</div><div class="eF">Gratuit</div></div>
 <script type="module">
 import * as THREE from './three.module.js';
@@ -395,7 +396,9 @@ window.renderFrame=(P)=>{
   setDay(!!P.day);phoneArm.visible=!!P.phone;phoneHead.visible=!!P.phone;wArmL.forEach(m=>m.visible=!P.phone);
   document.getElementById('app').style.display=P.app?'flex':'none';
   if(P.app){const im=document.querySelector('#app img'),sh=document.querySelector('#app .shot');const src=(typeof P.app==='string'&&P.app!=='accueil')?`app-${P.app}.png`:'app-accueil.png';
-    if(!im.src.endsWith(src))im.src=src;sh.classList.toggle('raw',src!=='app-accueil.png');sh.classList.toggle('side',P.shot==='phoneCU');}{const c=document.getElementById('chk');const k=P.chk??0;c.style.transform=`scale(${k})`;}
+    if(!im.src.endsWith(src))im.src=src;sh.classList.toggle('raw',src!=='app-accueil.png');sh.classList.toggle('side',P.shot==='phoneCU');}{const r=document.getElementById('rev');if(P.app==='poids'&&P.curve!=null){const im=document.querySelector('#app img'),W=488,H=1096,iw=1179,ih=2556,s=Math.max(W/iw,H/ih),ox=(W-iw*s)/2,oy=(H-ih*s)/2;
+    /* chart area of app-poids.png (1179x2556): curve from x=185 to x=1165, y=630..1100 — a cover slides away to reveal it */
+    const x0=185+(1165-185)*P.curve;r.style.display=P.curve>=1?'none':'block';r.style.left=(ox+x0*s)+'px';r.style.top=(oy+630*s)+'px';r.style.width=((1165-x0)*s)+'px';r.style.height=(470*s)+'px';}else r.style.display='none';}{const c=document.getElementById('chk');const k=P.chk??0;c.style.transform=`scale(${k})`;}
   document.getElementById('end').style.display=P.end?'flex':'none';if(P.end&&typeof P.end==='object'){const e=document.getElementById('end');if(e.dataset.k!==JSON.stringify(P.end)){e.dataset.k=JSON.stringify(P.end);e.querySelector('.eL').innerHTML=P.end.logo;e.querySelector('.eT').innerHTML=P.end.text;e.querySelector('.eF').innerHTML=P.end.badge;}}
   const t=P.t||0;
   setShot(P.shot||'wide',P.zoom||0,P.title?TITLE_LIFT[P.shot]||0:0);   // with a title, the camera rises so the face sits under the banner

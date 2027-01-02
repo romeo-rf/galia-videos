@@ -159,6 +159,8 @@ for i in range(N):
     if bt.get('title'): P['title'] = bt['title']
     if bt.get('app'):
         P['app'] = bt['app'] if isinstance(bt['app'], str) else True
+        if P['app'] == 'poids':  # the real weight curve draws itself from left to right
+            k = min(1.0, max(0.0, (u - 0.08) / 0.5)); P['curve'] = round(k * k * (3 - 2 * k), 4)
         td = next((d for d in dings if bt['t0'] <= d < bt['t1']), None)
         if td is not None:
             w = t - td
