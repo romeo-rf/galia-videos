@@ -1,0 +1,52 @@
+{
+ "id": "013-au-cas-ou",
+ "titre": "Au cas où…",
+ "sujet": "famille",
+ "animal": "chien",
+ "douleur": "Chacun nourrit le chien « au cas où » sans savoir si l'autre l'a déjà fait ; chez le vétérinaire, personne ne sait combien il pesait la dernière fois.",
+ "fonction_galia": "Suivi du poids : chaque pesée notée, la courbe visible par toute la famille (vraie capture Poids à fournir : app-poids.png)",
+ "end": {"logo": "Galia", "text": "Poids, vaccins,<br>partage en famille.", "badge": "Gratuit"},
+ "legende": "Tout le monde le nourrit… au cas où 🐶 Une question sur ce qu'il mange ou sur son poids ? Demande à ton vétérinaire. Galia garde ses pesées et les partage en famille, elle ne donne pas de conseils. Gratuit. #chien #famille #santéanimale #galia",
+ "beats": [
+  {
+   "shot": "hook", "scene": "cuisine", "day": true, "mood": "worried", "zoom": [0, 0.08],
+   "title": "Tout le monde le nourrit… <span class='y'>au cas où</span>",
+   "lines": [
+    {"who": "w", "tag": "[hesitant, then giving in]", "text": "Il me regarde comme s'il n'avait rien mangé… Bon, je lui en redonne. Au cas où.", "audio": "o1.mp3"}
+   ]
+  },
+  {
+   "shot": "phoneCU", "scene": "cuisine", "day": true, "mood": "phone",
+   "lines": [
+    {"who": "w", "tag": "[suspicious]", "text": "Tu lui as donné à manger ?", "audio": "o2.mp3"},
+    {"who": "p", "tag": "[casual]", "text": "Oui, ce matin. Et à midi. Au cas où.", "audio": "c1.mp3"},
+    {"who": "w", "tag": "[flat, guilty]", "text": "…Moi aussi.", "audio": "o3.mp3"}
+   ]
+  },
+  {
+   "shot": "petCU", "scene": "cuisine", "day": true, "mood": "smug", "zoom": [0, 0.1], "hold": 0.3,
+   "lines": [
+    {"who": "d", "tag": "[deadpan, to the camera]", "text": "Personne ne se parle dans cette maison. Et moi, je ne me plains pas.", "audio": "g1.mp3"}
+   ]
+  },
+  {
+   "shot": "ownerCU", "scene": "veto", "perso": "veto", "day": true, "mood": "calm", "zoom": [0, 0.06],
+   "lines": [
+    {"who": "s", "tag": "[warm, professional, slightly amused]", "text": "Alors, la balance dit… hum. Il pesait combien, la dernière fois ?", "audio": "v1.mp3"},
+    {"who": "wo", "tag": "[sheepish, small voice]", "text": "Euh… moins ?", "audio": "o4.mp3"}
+   ]
+  },
+  {
+   "shot": "wide", "scene": "salon", "day": true, "app": "poids", "mood": "calm,smug", "hold": 0.8,
+   "lines": [
+    {"who": "d", "tag": "[calm, a bit smug]", "text": "Depuis, chaque pesée est notée dans Galia, et toute la famille voit la courbe.", "audio": "g2.mp3"}
+   ]
+  },
+  {
+   "shot": "petCU", "scene": "salon", "day": true, "mood": "sad", "zoom": [0, 0.12],
+   "lines": [
+    {"who": "d", "tag": "[sighs, mock-sad]", "text": "Fini les « au cas où ». C'étaient mes préférés.", "audio": "g3.mp3"}
+   ]
+  }
+ ]
+}
