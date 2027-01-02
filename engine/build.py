@@ -16,6 +16,14 @@ OUT = f'{EP}/out'; os.makedirs(OUT, exist_ok=True)
 GAP_LINE, GAP_BEAT, PRE = E.get('gap_line', 0.25), E.get('gap_beat', 0.35), 0.15
 CLS = {'w': 'sw', 'wo': 'sw', 's': 'ss', 'd': 'sd', 'p': 'sp'}
 
+# Fail fast if a shot asks for an app screenshot that is not in engine/web
+# (otherwise the renderer waits for a 404 image and hangs).
+_WEB = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'web')
+for _i, _b in enumerate(E['beats']):
+    _a = _b.get('app')
+    if isinstance(_a, str) and _a != 'accueil' and not os.path.exists(f'{_WEB}/app-{_a}.png'):
+        sys.exit(f"plan {_i + 1} : capture manquante engine/web/app-{_a}.png — demander une vraie capture à Roméo")
+
 
 def load(line):
     f = f"{EP}/audio/{line['audio']}"
